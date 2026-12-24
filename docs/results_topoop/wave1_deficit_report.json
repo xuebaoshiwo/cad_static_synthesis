@@ -1,0 +1,924 @@
+{
+  "preview_meta": {
+    "library_dir": "/home/ubuntu/ericd/cad_static_synthesis/topoop/library",
+    "n_operators_loaded": 44,
+    "counts_by_layer": {
+      "L0_profile": 10,
+      "L0_path": 4,
+      "L1": 10,
+      "L2": 16,
+      "L3": 4
+    },
+    "attempted": 300,
+    "valid": 297,
+    "yield_rate": 0.99,
+    "by_regime": {
+      "concise": {
+        "attempted": 75,
+        "valid": 75,
+        "yield_rate": 1.0
+      },
+      "natural": {
+        "attempted": 90,
+        "valid": 90,
+        "yield_rate": 1.0
+      },
+      "hard": {
+        "attempted": 90,
+        "valid": 87,
+        "yield_rate": 0.9667
+      },
+      "creative": {
+        "attempted": 45,
+        "valid": 45,
+        "yield_rate": 1.0
+      }
+    },
+    "fail_reasons": {
+      "compose_failed": 3
+    },
+    "unique_ast_hashes": 291,
+    "unique_ast_ratio": 0.9798,
+    "unique_behavior_cells": 141,
+    "elapsed_s": 124.57
+  },
+  "aspect_distribution": {
+    "counts": {
+      "thin": 50,
+      "medium": 30,
+      "blocky": 217
+    },
+    "fracs": {
+      "thin": 0.1684,
+      "medium": 0.101,
+      "blocky": 0.7306
+    },
+    "target_natural_fracs": {
+      "thin": 0.3333,
+      "medium": 0.3333,
+      "blocky": 0.3333
+    }
+  },
+  "geo_quantiles": {
+    "faces": {
+      "n": 297,
+      "min": 6.0,
+      "p10": 17.6,
+      "p25": 27.0,
+      "p50": 49.0,
+      "p75": 78.0,
+      "p90": 110.4,
+      "max": 194.0,
+      "mean": 58.3502
+    },
+    "min_ext": {
+      "n": 297,
+      "min": 0.0422,
+      "p10": 0.1014,
+      "p25": 0.3724,
+      "p50": 0.636,
+      "p75": 0.7447,
+      "p90": 0.8746,
+      "max": 0.9986,
+      "mean": 0.5591
+    },
+    "h_dir": {
+      "n": 297,
+      "min": -0.0,
+      "p10": 0.651,
+      "p25": 1.0048,
+      "p50": 1.6868,
+      "p75": 2.3816,
+      "p90": 3.1279,
+      "max": 4.3242,
+      "mean": 1.7804
+    },
+    "curved_ratio": {
+      "n": 297,
+      "min": 0.0,
+      "p10": 0.0595,
+      "p25": 0.1667,
+      "p50": 0.3,
+      "p75": 0.4615,
+      "p90": 0.5859,
+      "max": 0.7513,
+      "mean": 0.316
+    },
+    "oblique_area": {
+      "n": 297,
+      "min": 0.0,
+      "p10": 0.0,
+      "p25": 0.0,
+      "p50": 0.0519,
+      "p75": 0.2092,
+      "p90": 0.4151,
+      "max": 0.8654,
+      "mean": 0.1382
+    },
+    "solid_fill": {
+      "n": 297,
+      "min": 0.0163,
+      "p10": 0.1369,
+      "p25": 0.2458,
+      "p50": 0.3792,
+      "p75": 0.4864,
+      "p90": 0.6722,
+      "max": 0.8974,
+      "mean": 0.3831
+    }
+  },
+  "rare_ops_18_coverage": {
+    "loft": {
+      "wave1_count": 42,
+      "wave1_freq": 0.1414,
+      "nat_ref": 0.02667,
+      "h80_ref": 0.125
+    },
+    "sweep": {
+      "wave1_count": 52,
+      "wave1_freq": 0.1751,
+      "nat_ref": 0.05667,
+      "h80_ref": 0.1375
+    },
+    "shell": {
+      "wave1_count": 13,
+      "wave1_freq": 0.0438,
+      "nat_ref": 0.01333,
+      "h80_ref": 0.025
+    },
+    "revolve": {
+      "wave1_count": 52,
+      "wave1_freq": 0.1751,
+      "nat_ref": 0.23,
+      "h80_ref": 0.2
+    },
+    "spline": {
+      "wave1_count": 103,
+      "wave1_freq": 0.3468,
+      "nat_ref": 0.04,
+      "h80_ref": 0.2125
+    },
+    "Plane": {
+      "wave1_count": 48,
+      "wave1_freq": 0.1616,
+      "nat_ref": null,
+      "h80_ref": null
+    },
+    "intersect": {
+      "wave1_count": 55,
+      "wave1_freq": 0.1852,
+      "nat_ref": 0.32,
+      "h80_ref": 0.8375
+    },
+    "cboreHole": {
+      "wave1_count": 40,
+      "wave1_freq": 0.1347,
+      "nat_ref": 0.15333,
+      "h80_ref": 0.125
+    },
+    "cskHole": {
+      "wave1_count": 48,
+      "wave1_freq": 0.1616,
+      "nat_ref": 0.15333,
+      "h80_ref": 0.125
+    },
+    "slot2D": {
+      "wave1_count": 59,
+      "wave1_freq": 0.1987,
+      "nat_ref": 0.13,
+      "h80_ref": 0.175
+    },
+    "fillet": {
+      "wave1_count": 108,
+      "wave1_freq": 0.3636,
+      "nat_ref": 0.70333,
+      "h80_ref": 0.95
+    },
+    "chamfer": {
+      "wave1_count": 129,
+      "wave1_freq": 0.4343,
+      "nat_ref": 0.31667,
+      "h80_ref": 0.5875
+    },
+    "ellipse": {
+      "wave1_count": 73,
+      "wave1_freq": 0.2458,
+      "nat_ref": null,
+      "h80_ref": null
+    },
+    "offset2D": {
+      "wave1_count": 46,
+      "wave1_freq": 0.1549,
+      "nat_ref": 0.00667,
+      "h80_ref": 0.0375
+    },
+    "twistExtrude": {
+      "wave1_count": 24,
+      "wave1_freq": 0.0808,
+      "nat_ref": null,
+      "h80_ref": null
+    },
+    "mirror": {
+      "wave1_count": 27,
+      "wave1_freq": 0.0909,
+      "nat_ref": 0.09333,
+      "h80_ref": 0.3375
+    },
+    "polarArray": {
+      "wave1_count": 76,
+      "wave1_freq": 0.2559,
+      "nat_ref": 0.05,
+      "h80_ref": 0.025
+    },
+    "rarray": {
+      "wave1_count": 158,
+      "wave1_freq": 0.532,
+      "nat_ref": 0.03333,
+      "h80_ref": 0.05
+    }
+  },
+  "hard80_tier_coverage": {
+    "strict_counts": {
+      "01_oblique_multi_axis": 0,
+      "02_freeform_loft_spline": 0,
+      "03_sweep_torus_manifold": 0,
+      "04_revolve_spoked_hub": 0,
+      "05_shell_cavity_housing": 8,
+      "06_multiview_sculpt": 0,
+      "07_prismatic_3axis_mech": 0,
+      "08_hybrid_rare_ops": 0
+    },
+    "geo_counts": {
+      "01_oblique_multi_axis": 39,
+      "02_freeform_loft_spline": 23,
+      "03_sweep_torus_manifold": 28,
+      "04_revolve_spoked_hub": 1,
+      "05_shell_cavity_housing": 17,
+      "06_multiview_sculpt": 6,
+      "07_prismatic_3axis_mech": 0,
+      "08_hybrid_rare_ops": 26
+    },
+    "strict_tiers_hit": 1,
+    "geo_tiers_hit": 7
+  },
+  "benchmark_knn_coverage": {
+    "deepcad": {
+      "n_bench": 299,
+      "nn_iou_mean": 0.6165,
+      "nn_iou_p25": 0.5195,
+      "nn_iou_p50": 0.6471,
+      "nn_iou_p75": 0.7493,
+      "nn_iou_p90": 0.8142,
+      "cov_ge_060": 0.6321,
+      "cov_ge_065": 0.4883,
+      "cov_ge_070": 0.3813,
+      "cov_ge_075": 0.2475,
+      "cov_ge_080": 0.1237
+    },
+    "fusion360": {
+      "n_bench": 300,
+      "nn_iou_mean": 0.5552,
+      "nn_iou_p25": 0.4396,
+      "nn_iou_p50": 0.5821,
+      "nn_iou_p75": 0.7077,
+      "nn_iou_p90": 0.7729,
+      "cov_ge_060": 0.4533,
+      "cov_ge_065": 0.3267,
+      "cov_ge_070": 0.2567,
+      "cov_ge_075": 0.16,
+      "cov_ge_080": 0.05
+    },
+    "grabcad_natural": {
+      "n_bench": 300,
+      "nn_iou_mean": 0.4618,
+      "nn_iou_p25": 0.3262,
+      "nn_iou_p50": 0.475,
+      "nn_iou_p75": 0.5849,
+      "nn_iou_p90": 0.6866,
+      "cov_ge_060": 0.2333,
+      "cov_ge_065": 0.1533,
+      "cov_ge_070": 0.0867,
+      "cov_ge_075": 0.0433,
+      "cov_ge_080": 0.01
+    },
+    "grabcad_hard80": {
+      "n_bench": 80,
+      "nn_iou_mean": 0.4047,
+      "nn_iou_p25": 0.3277,
+      "nn_iou_p50": 0.399,
+      "nn_iou_p75": 0.477,
+      "nn_iou_p90": 0.536,
+      "cov_ge_060": 0.0625,
+      "cov_ge_065": 0.025,
+      "cov_ge_070": 0.0125,
+      "cov_ge_075": 0.0125,
+      "cov_ge_080": 0.0
+    }
+  },
+  "per_operator_mount_stats": {
+    "l0_p01_stadium_slot_profile": {
+      "layer": "L0",
+      "attempted": 0,
+      "succeeded": 0,
+      "mount_rate": null,
+      "used_in_valid_parts": 19,
+      "top_fails": {}
+    },
+    "l0_p02_dogbone_link_profile": {
+      "layer": "L0",
+      "attempted": 0,
+      "succeeded": 0,
+      "mount_rate": null,
+      "used_in_valid_parts": 20,
+      "top_fails": {}
+    },
+    "l0_p03_l_bracket_profile": {
+      "layer": "L0",
+      "attempted": 0,
+      "succeeded": 0,
+      "mount_rate": null,
+      "used_in_valid_parts": 24,
+      "top_fails": {}
+    },
+    "l0_p04_t_rail_profile": {
+      "layer": "L0",
+      "attempted": 0,
+      "succeeded": 0,
+      "mount_rate": null,
+      "used_in_valid_parts": 23,
+      "top_fails": {}
+    },
+    "l0_p05_u_channel_profile": {
+      "layer": "L0",
+      "attempted": 0,
+      "succeeded": 0,
+      "mount_rate": null,
+      "used_in_valid_parts": 30,
+      "top_fails": {}
+    },
+    "l0_p06_cam_keyhole_profile": {
+      "layer": "L0",
+      "attempted": 0,
+      "succeeded": 0,
+      "mount_rate": null,
+      "used_in_valid_parts": 17,
+      "top_fails": {}
+    },
+    "l0_p07_trilobe_flange_profile": {
+      "layer": "L0",
+      "attempted": 0,
+      "succeeded": 0,
+      "mount_rate": null,
+      "used_in_valid_parts": 32,
+      "top_fails": {}
+    },
+    "l0_p08_chamfered_poly_profile": {
+      "layer": "L0",
+      "attempted": 0,
+      "succeeded": 0,
+      "mount_rate": null,
+      "used_in_valid_parts": 23,
+      "top_fails": {}
+    },
+    "l0_p09_closed_spline_profile": {
+      "layer": "L0",
+      "attempted": 0,
+      "succeeded": 0,
+      "mount_rate": null,
+      "used_in_valid_parts": 25,
+      "top_fails": {}
+    },
+    "l0_p10_ellipse_flange_profile": {
+      "layer": "L0",
+      "attempted": 0,
+      "succeeded": 0,
+      "mount_rate": null,
+      "used_in_valid_parts": 28,
+      "top_fails": {}
+    },
+    "l0_t01_arc_elbow_path": {
+      "layer": "L0",
+      "attempted": 0,
+      "succeeded": 0,
+      "mount_rate": null,
+      "used_in_valid_parts": 5,
+      "top_fails": {}
+    },
+    "l0_t02_ubend_return_path": {
+      "layer": "L0",
+      "attempted": 0,
+      "succeeded": 0,
+      "mount_rate": null,
+      "used_in_valid_parts": 5,
+      "top_fails": {}
+    },
+    "l0_t03_sbend_spline_path": {
+      "layer": "L0",
+      "attempted": 0,
+      "succeeded": 0,
+      "mount_rate": null,
+      "used_in_valid_parts": 5,
+      "top_fails": {}
+    },
+    "l0_t04_3d_compound_bend_path": {
+      "layer": "L0",
+      "attempted": 0,
+      "succeeded": 0,
+      "mount_rate": null,
+      "used_in_valid_parts": 4,
+      "top_fails": {}
+    },
+    "l1_b01_thin_plate_extrude": {
+      "layer": "L1",
+      "attempted": 52,
+      "succeeded": 52,
+      "mount_rate": 1.0,
+      "used_in_valid_parts": 52,
+      "top_fails": {}
+    },
+    "l1_b02_prismatic_extrude": {
+      "layer": "L1",
+      "attempted": 30,
+      "succeeded": 30,
+      "mount_rate": 1.0,
+      "used_in_valid_parts": 30,
+      "top_fails": {}
+    },
+    "l1_b03_stepped_dual_extrude": {
+      "layer": "L1",
+      "attempted": 40,
+      "succeeded": 37,
+      "mount_rate": 0.925,
+      "used_in_valid_parts": 36,
+      "top_fails": {
+        "expected_1_solid_got_2": 3
+      }
+    },
+    "l1_b04_freeform_loft_duct": {
+      "layer": "L1",
+      "attempted": 23,
+      "succeeded": 22,
+      "mount_rate": 0.9565,
+      "used_in_valid_parts": 21,
+      "top_fails": {
+        "StdFail_NotDone: BRep_API: command not done": 1
+      }
+    },
+    "l1_b05_swept_manifold_body": {
+      "layer": "L1",
+      "attempted": 20,
+      "succeeded": 19,
+      "mount_rate": 0.95,
+      "used_in_valid_parts": 19,
+      "top_fails": {
+        "Standard_NoSuchObject: NCollection_IndexedDataMap::FindFromKey": 1
+      }
+    },
+    "l1_b06_multiview_intersect_sculpt": {
+      "layer": "L1",
+      "attempted": 19,
+      "succeeded": 19,
+      "mount_rate": 1.0,
+      "used_in_valid_parts": 19,
+      "top_fails": {}
+    },
+    "l1_b07_revolved_stepped_hub": {
+      "layer": "L1",
+      "attempted": 52,
+      "succeeded": 52,
+      "mount_rate": 1.0,
+      "used_in_valid_parts": 52,
+      "top_fails": {}
+    },
+    "l1_b08_twist_helical_body": {
+      "layer": "L1",
+      "attempted": 24,
+      "succeeded": 24,
+      "mount_rate": 1.0,
+      "used_in_valid_parts": 24,
+      "top_fails": {}
+    },
+    "l1_b09_oblique_beveled_housing": {
+      "layer": "L1",
+      "attempted": 21,
+      "succeeded": 21,
+      "mount_rate": 1.0,
+      "used_in_valid_parts": 21,
+      "top_fails": {}
+    },
+    "l1_b10_hollow_channel_frame": {
+      "layer": "L1",
+      "attempted": 24,
+      "succeeded": 24,
+      "mount_rate": 1.0,
+      "used_in_valid_parts": 23,
+      "top_fails": {}
+    },
+    "l2_f01_cbore_bolt_ring": {
+      "layer": "L2",
+      "attempted": 42,
+      "succeeded": 40,
+      "mount_rate": 0.9524,
+      "used_in_valid_parts": 40,
+      "top_fails": {
+        "invalid:ValueError: Selected faces must be co-planar.": 1,
+        "noop_l2:dvol=0.00000,darea=0.00000,dfaces=0": 1
+      }
+    },
+    "l2_f02_csk_rect_hole_array": {
+      "layer": "L2",
+      "attempted": 48,
+      "succeeded": 48,
+      "mount_rate": 1.0,
+      "used_in_valid_parts": 48,
+      "top_fails": {}
+    },
+    "l2_f03_offset2d_stepped_pocket": {
+      "layer": "L2",
+      "attempted": 50,
+      "succeeded": 46,
+      "mount_rate": 0.92,
+      "used_in_valid_parts": 46,
+      "top_fails": {
+        "invalid:ValueError: Selected faces must be co-planar.": 3,
+        "noop_l2:dvol=0.00000,darea=0.00000,dfaces=0": 1
+      }
+    },
+    "l2_f04_slotted_mount_cutouts": {
+      "layer": "L2",
+      "attempted": 44,
+      "succeeded": 43,
+      "mount_rate": 0.9773,
+      "used_in_valid_parts": 42,
+      "top_fails": {
+        "noop_l2:dvol=0.00000,darea=0.00000,dfaces=0": 1
+      }
+    },
+    "l2_f05_spline_relief_pocket": {
+      "layer": "L2",
+      "attempted": 53,
+      "succeeded": 53,
+      "mount_rate": 1.0,
+      "used_in_valid_parts": 53,
+      "top_fails": {}
+    },
+    "l2_f06_stepped_boss_bore": {
+      "layer": "L2",
+      "attempted": 48,
+      "succeeded": 43,
+      "mount_rate": 0.8958,
+      "used_in_valid_parts": 42,
+      "top_fails": {
+        "invalid:ValueError: Selected faces must be co-planar.": 3,
+        "invalid:expected_1_solid_got_2": 2
+      }
+    },
+    "l2_f07_twin_mount_ears": {
+      "layer": "L2",
+      "attempted": 41,
+      "succeeded": 38,
+      "mount_rate": 0.9268,
+      "used_in_valid_parts": 38,
+      "top_fails": {
+        "invalid:expected_1_solid_got_5": 1,
+        "invalid:expected_1_solid_got_2": 1,
+        "invalid:expected_1_solid_got_3": 1
+      }
+    },
+    "l2_f08_stiffening_gusset_ribs": {
+      "layer": "L2",
+      "attempted": 65,
+      "succeeded": 61,
+      "mount_rate": 0.9385,
+      "used_in_valid_parts": 59,
+      "top_fails": {
+        "invalid:expected_1_solid_got_3": 1,
+        "invalid:expected_1_solid_got_2": 1,
+        "invalid:expected_1_solid_got_5": 1
+      }
+    },
+    "l2_f09_ellipse_port_collar": {
+      "layer": "L2",
+      "attempted": 52,
+      "succeeded": 49,
+      "mount_rate": 0.9423,
+      "used_in_valid_parts": 49,
+      "top_fails": {
+        "invalid:expected_1_solid_got_2": 3
+      }
+    },
+    "l2_f10_vent_cooling_array": {
+      "layer": "L2",
+      "attempted": 45,
+      "succeeded": 44,
+      "mount_rate": 0.9778,
+      "used_in_valid_parts": 43,
+      "top_fails": {
+        "max_faces:208": 1
+      }
+    },
+    "l2_f11_shell_cavity_wall": {
+      "layer": "L2",
+      "attempted": 47,
+      "succeeded": 15,
+      "mount_rate": 0.3191,
+      "used_in_valid_parts": 13,
+      "top_fails": {
+        "invalid:StdFail_NotDone: BRep_API: command not done": 22,
+        "invalid:brepcheck_invalid": 6,
+        "noop_l2:dvol=0.00000,darea=0.00000,dfaces=0": 4
+      }
+    },
+    "l2_f12_cross_axis_bore_keyway": {
+      "layer": "L2",
+      "attempted": 42,
+      "succeeded": 34,
+      "mount_rate": 0.8095,
+      "used_in_valid_parts": 34,
+      "top_fails": {
+        "invalid:expected_1_solid_got_2": 4,
+        "invalid:brepcheck_invalid": 1,
+        "invalid:expected_1_solid_got_5": 1
+      }
+    },
+    "l2_f13_oblique_angled_boss_cluster": {
+      "layer": "L2",
+      "attempted": 52,
+      "succeeded": 49,
+      "mount_rate": 0.9423,
+      "used_in_valid_parts": 48,
+      "top_fails": {
+        "invalid:expected_1_solid_got_2": 2,
+        "invalid:brepcheck_invalid": 1
+      }
+    },
+    "l2_f14_radial_spokes_or_fins": {
+      "layer": "L2",
+      "attempted": 63,
+      "succeeded": 62,
+      "mount_rate": 0.9841,
+      "used_in_valid_parts": 62,
+      "top_fails": {
+        "invalid:expected_1_solid_got_2": 1
+      }
+    },
+    "l2_f15_swept_bypass_tube": {
+      "layer": "L2",
+      "attempted": 55,
+      "succeeded": 48,
+      "mount_rate": 0.8727,
+      "used_in_valid_parts": 48,
+      "top_fails": {
+        "invalid:expected_1_solid_got_2": 7
+      }
+    },
+    "l2_f16_multiview_chamfer_sculpt": {
+      "layer": "L2",
+      "attempted": 48,
+      "succeeded": 44,
+      "mount_rate": 0.9167,
+      "used_in_valid_parts": 43,
+      "top_fails": {
+        "invalid:expected_1_solid_got_2": 3,
+        "invalid:expected_1_solid_got_3": 1
+      }
+    },
+    "l3_s01_mirror_symmetry": {
+      "layer": "L3",
+      "attempted": 32,
+      "succeeded": 28,
+      "mount_rate": 0.875,
+      "used_in_valid_parts": 27,
+      "top_fails": {
+        "invalid:brepcheck_invalid": 1,
+        "max_faces:202": 1,
+        "max_faces:199": 1
+      }
+    },
+    "l3_s02_vertical_edge_fillet": {
+      "layer": "L3",
+      "attempted": 118,
+      "succeeded": 66,
+      "mount_rate": 0.5593,
+      "used_in_valid_parts": 66,
+      "top_fails": {
+        "invalid:Standard_Failure: There are no suitable edges for chamfer or fillet": 30,
+        "invalid:StdFail_NotDone: BRep_API: command not done": 11,
+        "invalid:brepcheck_invalid": 6
+      }
+    },
+    "l3_s03_top_bottom_chamfer": {
+      "layer": "L3",
+      "attempted": 135,
+      "succeeded": 89,
+      "mount_rate": 0.6593,
+      "used_in_valid_parts": 87,
+      "top_fails": {
+        "invalid:Standard_Failure: There are no suitable edges for chamfer or fillet": 29,
+        "invalid:StdFail_NotDone: BRep_API: command not done": 8,
+        "invalid:TopoDS_FrozenShape: TopoDS_Builder::Add": 3
+      }
+    },
+    "l3_s04_mixed_edge_finish": {
+      "layer": "L3",
+      "attempted": 121,
+      "succeeded": 42,
+      "mount_rate": 0.3471,
+      "used_in_valid_parts": 42,
+      "top_fails": {
+        "invalid:Standard_Failure: There are no suitable edges for chamfer or fillet": 51,
+        "invalid:StdFail_NotDone: BRep_API: command not done": 22,
+        "invalid:TopoDS_FrozenShape: TopoDS_Builder::Add": 3
+      }
+    }
+  },
+  "wave2_deficit_specs": [
+    {
+      "op_id": "l2_w2_3axis_cnc_port_block",
+      "layer": "L2",
+      "requires_port": "body_cross_axis",
+      "prefix": "cncbx",
+      "keywords": [
+        "cut",
+        "chamfer",
+        "box",
+        "cboreHole",
+        "rarray"
+      ],
+      "target_tiers": [
+        "07_prismatic_3axis_mech"
+      ],
+      "required_tokens": [
+        ".cut(",
+        ".union("
+      ],
+      "design_goal": "Add genuine 3-axis CNC machined features across BOTH `XZ` and `YZ` orthogonal workplanes (stepped side mounting pads with bevels fused cleanly into the host body plus orthogonal side pockets, cross-bores, and counterbored/slotted fastener cuts) to push `n_ax >= 3`, `n_bools`, and `h_dir >= 2.2`.",
+      "extra_notes": "CLOSED-LOOP WAVE-2 DEFICIT TARGET: Hard-80 tier `07_prismatic_3axis_mech` had only 0 strict hits and 0 geo hits in Wave-1 preview composition.",
+      "wave": 2,
+      "deficit_tag": "hard80_tier:07_prismatic_3axis_mech",
+      "deficit_evidence": {
+        "tier": "07_prismatic_3axis_mech",
+        "wave1_strict_hits": 0,
+        "wave1_geo_hits": 0,
+        "all_strict_hits": {
+          "01_oblique_multi_axis": 0,
+          "02_freeform_loft_spline": 0,
+          "03_sweep_torus_manifold": 0,
+          "04_revolve_spoked_hub": 0,
+          "05_shell_cavity_housing": 8,
+          "06_multiview_sculpt": 0,
+          "07_prismatic_3axis_mech": 0,
+          "08_hybrid_rare_ops": 0
+        },
+        "all_geo_hits": {
+          "01_oblique_multi_axis": 39,
+          "02_freeform_loft_spline": 23,
+          "03_sweep_torus_manifold": 28,
+          "04_revolve_spoked_hub": 1,
+          "05_shell_cavity_housing": 17,
+          "06_multiview_sculpt": 6,
+          "07_prismatic_3axis_mech": 0,
+          "08_hybrid_rare_ops": 26
+        }
+      },
+      "seed_uuids": [
+        "batch_0005__00007364_conveyor-sensor-rack-1-s39fbdb1679579b34dd2cfd87",
+        "batch_0015__00006512_nema-14-2-sc354ca98fee22b303361f7a3"
+      ],
+      "fallback_seed_uuids": [
+        "batch_0020__00004124_assembly-table-for-dual-unit-device-production-1-s622001575132f5e620b22d13",
+        "batch_0011__00001649_home-made-trailer-1-sda98b0674ba62ffe4525e2e7"
+      ]
+    },
+    {
+      "op_id": "l1_w2_revolved_spoked_rotor",
+      "layer": "L1",
+      "consumes_l0": null,
+      "prefix": "rotor",
+      "keywords": [
+        "revolve",
+        "polarArray",
+        "spline",
+        "intersect"
+      ],
+      "target_tiers": [
+        "04_revolve_spoked_hub"
+      ],
+      "required_tokens": [
+        ".revolve("
+      ],
+      "design_goal": "Build a stepped industrial pulley/flywheel/rotor base body using `.revolve(360, ...)` around Z with recessed web grooves, thick outer rim, and central hub collar (keeping flat top/bottom planar ports and `(0,0,0)` inside bbox), PLUS a `for`-loop radial array of 4-6 lightening windows or curved stiffening spokes intersecting the web to drive `04_revolve_spoked_hub` (`n_dirs >= 11`, `faces` 55-120).",
+      "extra_notes": "CLOSED-LOOP WAVE-2 DEFICIT TARGET: Hard-80 tier `04_revolve_spoked_hub` had only 0 strict hits and 1 geo hits in Wave-1 preview composition.",
+      "wave": 2,
+      "deficit_tag": "hard80_tier:04_revolve_spoked_hub",
+      "deficit_evidence": {
+        "tier": "04_revolve_spoked_hub",
+        "wave1_strict_hits": 0,
+        "wave1_geo_hits": 1,
+        "all_strict_hits": {
+          "01_oblique_multi_axis": 0,
+          "02_freeform_loft_spline": 0,
+          "03_sweep_torus_manifold": 0,
+          "04_revolve_spoked_hub": 0,
+          "05_shell_cavity_housing": 8,
+          "06_multiview_sculpt": 0,
+          "07_prismatic_3axis_mech": 0,
+          "08_hybrid_rare_ops": 0
+        },
+        "all_geo_hits": {
+          "01_oblique_multi_axis": 39,
+          "02_freeform_loft_spline": 23,
+          "03_sweep_torus_manifold": 28,
+          "04_revolve_spoked_hub": 1,
+          "05_shell_cavity_housing": 17,
+          "06_multiview_sculpt": 6,
+          "07_prismatic_3axis_mech": 0,
+          "08_hybrid_rare_ops": 26
+        }
+      },
+      "seed_uuids": [
+        "batch_0019__00001998_aciera-f4-milling-machine-1-s63ac6a4386715d9678a60229",
+        "batch_0022__e334a68d562998c9_bicycle-194-sbf562b7e3c561058d06f0b35"
+      ],
+      "fallback_seed_uuids": [
+        "batch_0011__00001649_home-made-trailer-1-sda98b0674ba62ffe4525e2e7",
+        "batch_0027__dd2e75820a153bfa_cover-cutter-1-s23096cbc25d83fe4d24a302f"
+      ]
+    },
+    {
+      "op_id": "l2_w2_shelled_cup_hood",
+      "layer": "L2",
+      "requires_port": "planar",
+      "prefix": "shcup",
+      "keywords": [
+        "shell",
+        "rect",
+        "circle"
+      ],
+      "target_tiers": [
+        "05_shell_cavity_housing"
+      ],
+      "required_tokens": [
+        ".shell("
+      ],
+      "design_goal": "Build a thin-walled hollow rectangular/cylindrical protective hood/cup on `port.wp_expr` by creating a clean standalone solid cupped with `.faces('>Z').shell(-wall_t)` (or open-top shelled boss) and fusing cleanly onto `port.wp_expr` so `.shell()` triggers reliably even on complex hosts.",
+      "extra_notes": "CLOSED-LOOP WAVE-2 RARE-OP DEFICIT TARGET: Lowest Wave-1 rare-op frequencies were {'shell': 0.0438, 'twistExtrude': 0.0808, 'mirror': 0.0909}.",
+      "wave": 2,
+      "deficit_tag": "rare_ops:shell+twistExtrude",
+      "deficit_evidence": {
+        "rarest_ops": {
+          "shell": 0.0438,
+          "twistExtrude": 0.0808,
+          "mirror": 0.0909,
+          "cboreHole": 0.1347,
+          "loft": 0.1414,
+          "offset2D": 0.1549
+        }
+      },
+      "seed_uuids": [
+        "batch_0003__00006669_black-pepper-thresher-machine-1-s2d01883d5ea18ccaaf15ee02",
+        "batch_0023__259c031cd45345b7_bulldozer-10-sb1020bfce71448d65f3151d2"
+      ],
+      "fallback_seed_uuids": [
+        "batch_0019__00001170_ac-servo-motor-29-sdb664602a7249a5e729144e1",
+        "batch_0018__00002932_42061-telehandler-1-sac9aa6b3ad0f392d3d73ea86"
+      ]
+    },
+    {
+      "op_id": "l1_w2_thin_slotted_sheet_plate",
+      "layer": "L1",
+      "consumes_l0": "profile_1",
+      "prefix": "shplt",
+      "require_thin": true,
+      "keywords": [
+        "slot2D",
+        "extrude",
+        "fillet",
+        "mirror"
+      ],
+      "target_tiers": [
+        "natural"
+      ],
+      "design_goal": "Extrude a thin industrial sheet-metal mounting plate / gusseted flange directly from the L0 `profile_1` contour (`min_ext / max_ext` strictly in `[0.045, 0.125]` on EVERY seed!) with a subtle stamped stiffening step or lightening cutout while keeping clean large top/bottom `PlanarPort`s.",
+      "extra_notes": "CLOSED-LOOP WAVE-2 ASPECT DEFICIT TARGET: Wave-1 `thin` fraction was 0.168 (target ~0.333; full aspect fracs={'thin': 0.1684, 'medium': 0.101, 'blocky': 0.7306}). Keep thickness strictly < 0.125 * max_span!",
+      "wave": 2,
+      "deficit_tag": "aspect_bucket:thin",
+      "deficit_evidence": {
+        "wave1_aspect_fracs": {
+          "thin": 0.1684,
+          "medium": 0.101,
+          "blocky": 0.7306
+        },
+        "target_thin": 0.3333
+      },
+      "seed_uuids": [
+        "batch_0018__00002932_42061-telehandler-1-sac9aa6b3ad0f392d3d73ea86",
+        "batch_0026__9de1897d2d92ef8e_connection-board-for-surface-mounting-5-s2dbc7c2f981fb77605cec7f0"
+      ],
+      "fallback_seed_uuids": [
+        "batch_0021__00001903_automotive-radiators-1-s14d951c2148aa6d07b644973",
+        "batch_0011__00008284_gx12-3p-1-s6939ce57889e439eb8df4d7e"
+      ]
+    }
+  ]
+}

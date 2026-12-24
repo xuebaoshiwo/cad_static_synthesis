@@ -1,0 +1,187 @@
+{
+  "checkpoints": [
+    100,
+    300,
+    600,
+    1200,
+    2400
+  ],
+  "bench1k_clone_index": {
+    "npz": "/shared/ericd/compobrep_synth_20261224/data/bench1k_strict_clone_index.npz",
+    "json": "/shared/ericd/compobrep_synth_20261224/data/bench1k_strict_clone_index.json",
+    "n_bench_grids": 2000,
+    "n_bench_ast_hashes": 2000
+  },
+  "arms": {
+    "scale2400_topoop": {
+      "arm": "scale2400_topoop",
+      "arm_dir": "/shared/ericd/compobrep_synth_20261224/runs/scale2400_topoop",
+      "n_total": 2400,
+      "gen_stats_summary": {
+        "accepted_n": 2400,
+        "attempted_n": 4065,
+        "yield_rate": 0.5904,
+        "wall_time_s": 1941.19,
+        "workers": 20,
+        "samples_per_sec_total": 1.2364,
+        "interleaving": "exact_20slot_cycle_25concise_35natural_25hard_15creative"
+      },
+      "eval_timing_s": {
+        "self_oh48": 42.6,
+        "bench1k_cross_oh48": 37.99
+      },
+      "checkpoints": [
+        {
+          "n": 100,
+          "uniq_ast_hashes": 100,
+          "uniq_ast_ratio": 1.0,
+          "stmt_3gram_uniq": 934,
+          "stmt_3gram_total": 2969,
+          "stmt_3gram_uniq_ratio": 0.3145840350286292,
+          "uniq_behavior_cells": 79,
+          "behavior_cell_entropy": 6.188758439731467,
+          "nn_iou32_med": 0.6433199644088745,
+          "nn_iou32_mean": 0.6215516924858093,
+          "nn_iou32_p90": 0.7993202209472656,
+          "nn_iou32_max": 0.8235294222831726,
+          "near_dup_rate_85": 0.0,
+          "near_dup_rate_90": 0.0,
+          "vendi_desc": 11.221078032547233,
+          "vendi_iou": 33.435587629504745,
+          "strict_leak_clones_95": 0,
+          "strict_leak_clones_95_geo": 0,
+          "strict_leak_clones_95_ast": 0,
+          "synth_to_bench1k_max_iou_p95": 0.8021640181541443,
+          "synth_to_bench1k_max_iou_max": 0.9071637392044067,
+          "regime_counts": {
+            "concise": 25,
+            "natural": 35,
+            "hard": 25,
+            "creative": 15
+          },
+          "n_distinct_base_names": 12
+        },
+        {
+          "n": 300,
+          "uniq_ast_hashes": 300,
+          "uniq_ast_ratio": 1.0,
+          "stmt_3gram_uniq": 2033,
+          "stmt_3gram_total": 9461,
+          "stmt_3gram_uniq_ratio": 0.21488214776450693,
+          "uniq_behavior_cells": 165,
+          "behavior_cell_entropy": 7.034880307645536,
+          "nn_iou32_med": 0.6990616321563721,
+          "nn_iou32_mean": 0.6712276339530945,
+          "nn_iou32_p90": 0.8140090107917786,
+          "nn_iou32_max": 0.8457702398300171,
+          "near_dup_rate_85": 0.0,
+          "near_dup_rate_90": 0.0,
+          "vendi_desc": 12.820812082759721,
+          "vendi_iou": 59.03228853846039,
+          "strict_leak_clones_95": 0,
+          "strict_leak_clones_95_geo": 0,
+          "strict_leak_clones_95_ast": 0,
+          "synth_to_bench1k_max_iou_p95": 0.7976650595664978,
+          "synth_to_bench1k_max_iou_max": 0.9071637392044067,
+          "regime_counts": {
+            "concise": 75,
+            "natural": 105,
+            "hard": 75,
+            "creative": 45
+          },
+          "n_distinct_base_names": 12
+        },
+        {
+          "n": 600,
+          "uniq_ast_hashes": 600,
+          "uniq_ast_ratio": 1.0,
+          "stmt_3gram_uniq": 3233,
+          "stmt_3gram_total": 19792,
+          "stmt_3gram_uniq_ratio": 0.16334882780921584,
+          "uniq_behavior_cells": 240,
+          "behavior_cell_entropy": 7.319151943607113,
+          "nn_iou32_med": 0.712671160697937,
+          "nn_iou32_mean": 0.6917093992233276,
+          "nn_iou32_p90": 0.8242068886756897,
+          "nn_iou32_max": 0.8485100865364075,
+          "near_dup_rate_85": 0.0,
+          "near_dup_rate_90": 0.0,
+          "vendi_desc": 12.82359456141609,
+          "vendi_iou": 82.54530494685294,
+          "strict_leak_clones_95": 0,
+          "strict_leak_clones_95_geo": 0,
+          "strict_leak_clones_95_ast": 0,
+          "synth_to_bench1k_max_iou_p95": 0.7976241111755371,
+          "synth_to_bench1k_max_iou_max": 0.94921875,
+          "regime_counts": {
+            "concise": 150,
+            "natural": 210,
+            "hard": 150,
+            "creative": 90
+          },
+          "n_distinct_base_names": 12
+        },
+        {
+          "n": 1200,
+          "uniq_ast_hashes": 1200,
+          "uniq_ast_ratio": 1.0,
+          "stmt_3gram_uniq": 5104,
+          "stmt_3gram_total": 39159,
+          "stmt_3gram_uniq_ratio": 0.1303404070584029,
+          "uniq_behavior_cells": 338,
+          "behavior_cell_entropy": 7.59610252108242,
+          "nn_iou32_med": 0.745598554611206,
+          "nn_iou32_mean": 0.715939462184906,
+          "nn_iou32_p90": 0.8328622579574585,
+          "nn_iou32_max": 0.8495193719863892,
+          "near_dup_rate_85": 0.0,
+          "near_dup_rate_90": 0.0,
+          "vendi_desc": 13.33951561775129,
+          "vendi_iou": 107.75653204076332,
+          "strict_leak_clones_95": 0,
+          "strict_leak_clones_95_geo": 0,
+          "strict_leak_clones_95_ast": 0,
+          "synth_to_bench1k_max_iou_p95": 0.7876536846160889,
+          "synth_to_bench1k_max_iou_max": 0.94921875,
+          "regime_counts": {
+            "concise": 300,
+            "natural": 420,
+            "hard": 300,
+            "creative": 180
+          },
+          "n_distinct_base_names": 12
+        },
+        {
+          "n": 2400,
+          "uniq_ast_hashes": 2400,
+          "uniq_ast_ratio": 1.0,
+          "stmt_3gram_uniq": 7853,
+          "stmt_3gram_total": 81577,
+          "stmt_3gram_uniq_ratio": 0.09626487858097257,
+          "uniq_behavior_cells": 439,
+          "behavior_cell_entropy": 7.732241489026497,
+          "nn_iou32_med": 0.7630904316902161,
+          "nn_iou32_mean": 0.7396968603134155,
+          "nn_iou32_p90": 0.8388503789901733,
+          "nn_iou32_max": 0.8498495221138,
+          "near_dup_rate_85": 0.0,
+          "near_dup_rate_90": 0.0,
+          "vendi_desc": 13.820849231139892,
+          "vendi_iou": 151.53743569809217,
+          "strict_leak_clones_95": 0,
+          "strict_leak_clones_95_geo": 0,
+          "strict_leak_clones_95_ast": 0,
+          "synth_to_bench1k_max_iou_p95": 0.7816765308380127,
+          "synth_to_bench1k_max_iou_max": 0.94921875,
+          "regime_counts": {
+            "concise": 600,
+            "natural": 840,
+            "hard": 600,
+            "creative": 360
+          },
+          "n_distinct_base_names": 12
+        }
+      ]
+    }
+  }
+}

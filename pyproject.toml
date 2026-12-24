@@ -22,4 +22,4 @@ render = [
 ]
 
 [tool.setuptools.packages.find]
-include = ["structgram*", "compobrep*", "baselines*"]
+include = ["topoop*", "structgram*", "compobrep*", "baselines*"]

@@ -1,0 +1,927 @@
+{
+  "created_at": "2026-12-25T03:59:48+0800",
+  "source": "/shared/ericd/compobrep_synth_20261224/runs/scale2400_topoop/samples.jsonl",
+  "total_cards": 32,
+  "showcase_count": 24,
+  "cross_host_count": 8,
+  "showcase_meta": {
+    "total": 24,
+    "regime_counts": {
+      "concise": 6,
+      "creative": 6,
+      "hard": 6,
+      "natural": 6
+    },
+    "natural_aspect_counts": {
+      "blocky": 2,
+      "medium": 2,
+      "thin": 2
+    },
+    "hard_geo_tiers": [
+      "01_oblique_multi_axis",
+      "02_freeform_loft_spline",
+      "03_sweep_torus_manifold",
+      "04_revolve_spoked_hub",
+      "05_shell_cavity_housing",
+      "06_multiview_sculpt",
+      "07_prismatic_3axis_mech",
+      "08_hybrid_rare_ops"
+    ],
+    "hard_strict_tiers": [
+      "01_oblique_multi_axis",
+      "02_freeform_loft_spline",
+      "03_sweep_torus_manifold",
+      "04_revolve_spoked_hub",
+      "05_shell_cavity_housing",
+      "06_multiview_sculpt",
+      "08_hybrid_rare_ops"
+    ],
+    "unique_l1_count": 12,
+    "expected_l1_count": 12,
+    "covered_l1_ops": [
+      "l1_b01_thin_plate_extrude",
+      "l1_b02_prismatic_extrude",
+      "l1_b03_stepped_dual_extrude",
+      "l1_b04_freeform_loft_duct",
+      "l1_b05_swept_manifold_body",
+      "l1_b06_multiview_intersect_sculpt",
+      "l1_b07_revolved_stepped_hub",
+      "l1_b08_twist_helical_body",
+      "l1_b09_oblique_beveled_housing",
+      "l1_b10_hollow_channel_frame",
+      "l1_w2_revolved_spoked_rotor",
+      "l1_w2_thin_slotted_sheet_plate"
+    ],
+    "missing_l1_ops": [],
+    "unique_l0_count": 14,
+    "unique_l2_count": 18,
+    "unique_l3_count": 4
+  },
+  "cross_composition_groups": [
+    {
+      "l2_op": "l2_f01_cbore_bolt_ring",
+      "role": "Planar 2D/2.5D Reusable Feature",
+      "n_hosts": 4,
+      "distinct_l1_hosts": [
+        "l1_b01_thin_plate_extrude",
+        "l1_b04_freeform_loft_duct",
+        "l1_b07_revolved_stepped_hub",
+        "l1_b10_hollow_channel_frame"
+      ],
+      "sample_ids": [
+        "scale2400_topoop_00265_concise_s20261514",
+        "scale2400_topoop_01913_concise_s20263724",
+        "scale2400_topoop_02133_concise_s20264335",
+        "scale2400_topoop_00243_creative_s20261391"
+      ],
+      "regimes": [
+        "concise",
+        "concise",
+        "concise",
+        "creative"
+      ],
+      "faces": [
+        28,
+        33,
+        29,
+        74
+      ],
+      "noop_verdicts": [
+        "pass",
+        "pass",
+        "pass",
+        "pass"
+      ],
+      "iou_stats": {
+        "min": 0.0252,
+        "mean": 0.2002,
+        "max": 0.368
+      },
+      "iou_matrix": [
+        [
+          1.0,
+          0.1195,
+          0.1196,
+          0.0252
+        ],
+        [
+          0.1195,
+          1.0,
+          0.368,
+          0.3146
+        ],
+        [
+          0.1196,
+          0.368,
+          1.0,
+          0.2545
+        ],
+        [
+          0.0252,
+          0.3146,
+          0.2545,
+          1.0
+        ]
+      ]
+    },
+    {
+      "l2_op": "l2_f15_swept_bypass_tube",
+      "role": "High-Order 3D Reusable Feature",
+      "n_hosts": 4,
+      "distinct_l1_hosts": [
+        "l1_b02_prismatic_extrude",
+        "l1_b04_freeform_loft_duct",
+        "l1_b09_oblique_beveled_housing",
+        "l1_w2_revolved_spoked_rotor"
+      ],
+      "sample_ids": [
+        "scale2400_topoop_01343_creative_s20263087",
+        "scale2400_topoop_00170_hard_s20261410",
+        "scale2400_topoop_00202_hard_s20261400",
+        "scale2400_topoop_00436_natural_s20264048"
+      ],
+      "regimes": [
+        "creative",
+        "hard",
+        "hard",
+        "natural"
+      ],
+      "faces": [
+        46,
+        86,
+        50,
+        66
+      ],
+      "noop_verdicts": [
+        "pass",
+        "pass",
+        "pass",
+        "pass"
+      ],
+      "iou_stats": {
+        "min": 0.0825,
+        "mean": 0.2371,
+        "max": 0.7412
+      },
+      "iou_matrix": [
+        [
+          1.0,
+          0.0825,
+          0.7412,
+          0.196
+        ],
+        [
+          0.0825,
+          1.0,
+          0.1002,
+          0.097
+        ],
+        [
+          0.7412,
+          0.1002,
+          1.0,
+          0.2059
+        ],
+        [
+          0.196,
+          0.097,
+          0.2059,
+          1.0
+        ]
+      ]
+    }
+  ],
+  "showcase_items": [
+    {
+      "idx": 1,
+      "sample_id": "scale2400_topoop_00585_concise_s20262265",
+      "regime": "concise",
+      "sub_regime": "concise_ultra",
+      "l0_ops": [
+        "l0_p03_l_bracket_profile",
+        "l0_p09_closed_spline_profile"
+      ],
+      "l1_op": "l1_b04_freeform_loft_duct",
+      "l2_ops": [],
+      "l3_op": "l3_s04_mixed_edge_finish",
+      "faces": 12,
+      "aspect_max": 1.396,
+      "aspect_bucket": "blocky",
+      "r100_rel_err": 2.0868020700248736e-05,
+      "noop": {
+        "verdict": "pass",
+        "weighted_ineffective": 0.0,
+        "sandbox": "bwrap"
+      },
+      "hard80_strict": [],
+      "hard80_geo": [],
+      "code_lines": 35
+    },
+    {
+      "idx": 2,
+      "sample_id": "scale2400_topoop_00777_concise_s20262659",
+      "regime": "concise",
+      "sub_regime": "concise_ultra",
+      "l0_ops": [
+        "l0_p04_t_rail_profile",
+        "l0_t04_3d_compound_bend_path"
+      ],
+      "l1_op": "l1_b05_swept_manifold_body",
+      "l2_ops": [],
+      "l3_op": "l3_s03_top_bottom_chamfer",
+      "faces": 15,
+      "aspect_max": 2.606,
+      "aspect_bucket": "medium",
+      "r100_rel_err": 2.3820296243712845e-05,
+      "noop": {
+        "verdict": "pass",
+        "weighted_ineffective": 0.0,
+        "sandbox": "bwrap"
+      },
+      "hard80_strict": [],
+      "hard80_geo": [],
+      "code_lines": 28
+    },
+    {
+      "idx": 3,
+      "sample_id": "scale2400_topoop_01277_concise_s20263131",
+      "regime": "concise",
+      "sub_regime": "concise_1feat",
+      "l0_ops": [
+        "l0_p08_chamfered_poly_profile"
+      ],
+      "l1_op": "l1_b02_prismatic_extrude",
+      "l2_ops": [
+        "l2_f09_ellipse_port_collar"
+      ],
+      "l3_op": "l3_s01_mirror_symmetry",
+      "faces": 22,
+      "aspect_max": 2.174,
+      "aspect_bucket": "blocky",
+      "r100_rel_err": 7.681035654627522e-06,
+      "noop": {
+        "verdict": "pass",
+        "weighted_ineffective": 1.0,
+        "sandbox": "bwrap"
+      },
+      "hard80_strict": [],
+      "hard80_geo": [],
+      "code_lines": 30
+    },
+    {
+      "idx": 4,
+      "sample_id": "scale2400_topoop_01869_concise_s20265123",
+      "regime": "concise",
+      "sub_regime": "concise_1feat",
+      "l0_ops": [
+        "l0_p06_cam_keyhole_profile"
+      ],
+      "l1_op": "l1_b03_stepped_dual_extrude",
+      "l2_ops": [
+        "l2_f08_stiffening_gusset_ribs"
+      ],
+      "l3_op": "l3_s02_vertical_edge_fillet",
+      "faces": 29,
+      "aspect_max": 1.23,
+      "aspect_bucket": "blocky",
+      "r100_rel_err": 4.8447191050513536e-05,
+      "noop": {
+        "verdict": "pass",
+        "weighted_ineffective": 0.0,
+        "sandbox": "bwrap"
+      },
+      "hard80_strict": [],
+      "hard80_geo": [],
+      "code_lines": 30
+    },
+    {
+      "idx": 5,
+      "sample_id": "scale2400_topoop_02225_concise_s20264609",
+      "regime": "concise",
+      "sub_regime": "concise_2feat",
+      "l0_ops": [
+        "l0_p10_ellipse_flange_profile"
+      ],
+      "l1_op": "l1_b08_twist_helical_body",
+      "l2_ops": [
+        "l2_f07_twin_mount_ears",
+        "l2_f02_csk_rect_hole_array"
+      ],
+      "l3_op": "l3_s02_vertical_edge_fillet",
+      "faces": 33,
+      "aspect_max": 2.257,
+      "aspect_bucket": "blocky",
+      "r100_rel_err": 4.7976084567551424e-05,
+      "noop": {
+        "verdict": "pass",
+        "weighted_ineffective": 0.0,
+        "sandbox": "bwrap"
+      },
+      "hard80_strict": [],
+      "hard80_geo": [],
+      "code_lines": 33
+    },
+    {
+      "idx": 6,
+      "sample_id": "scale2400_topoop_01680_concise_s20263312",
+      "regime": "concise",
+      "sub_regime": "concise_2feat",
+      "l0_ops": [
+        "l0_p05_u_channel_profile"
+      ],
+      "l1_op": "l1_b01_thin_plate_extrude",
+      "l2_ops": [
+        "l2_f12_cross_axis_bore_keyway",
+        "l2_f16_multiview_chamfer_sculpt"
+      ],
+      "l3_op": "l3_s02_vertical_edge_fillet",
+      "faces": 20,
+      "aspect_max": 12.304,
+      "aspect_bucket": "thin",
+      "r100_rel_err": 3.32448212877523e-05,
+      "noop": {
+        "verdict": "pass",
+        "weighted_ineffective": 0.0,
+        "sandbox": "bwrap"
+      },
+      "hard80_strict": [],
+      "hard80_geo": [],
+      "code_lines": 50
+    },
+    {
+      "idx": 7,
+      "sample_id": "scale2400_topoop_02314_natural_s20265146",
+      "regime": "natural",
+      "sub_regime": "natural_thin",
+      "l0_ops": [
+        "l0_p07_trilobe_flange_profile"
+      ],
+      "l1_op": "l1_w2_thin_slotted_sheet_plate",
+      "l2_ops": [
+        "l2_f01_cbore_bolt_ring",
+        "l2_f03_offset2d_stepped_pocket",
+        "l2_f14_radial_spokes_or_fins"
+      ],
+      "l3_op": null,
+      "faces": 141,
+      "aspect_max": 13.598,
+      "aspect_bucket": "thin",
+      "r100_rel_err": 6.053027536736977e-05,
+      "noop": {
+        "verdict": "pass",
+        "weighted_ineffective": 0.0,
+        "sandbox": "bwrap"
+      },
+      "hard80_strict": [],
+      "hard80_geo": [],
+      "code_lines": 57
+    },
+    {
+      "idx": 8,
+      "sample_id": "scale2400_topoop_01332_natural_s20264570",
+      "regime": "natural",
+      "sub_regime": "natural_medium_prismatic",
+      "l0_ops": [
+        "l0_p02_dogbone_link_profile",
+        "l0_t03_sbend_spline_path"
+      ],
+      "l1_op": "l1_b05_swept_manifold_body",
+      "l2_ops": [
+        "l2_f15_swept_bypass_tube",
+        "l2_w2_3axis_cnc_port_block",
+        "l2_f02_csk_rect_hole_array"
+      ],
+      "l3_op": "l3_s02_vertical_edge_fillet",
+      "faces": 111,
+      "aspect_max": 12.218,
+      "aspect_bucket": "thin",
+      "r100_rel_err": 2.0395985624617198e-05,
+      "noop": {
+        "verdict": "review",
+        "weighted_ineffective": null,
+        "sandbox": "bwrap"
+      },
+      "hard80_strict": [],
+      "hard80_geo": [],
+      "code_lines": 105
+    },
+    {
+      "idx": 9,
+      "sample_id": "scale2400_topoop_01296_natural_s20264470",
+      "regime": "natural",
+      "sub_regime": "natural_medium_prismatic",
+      "l0_ops": [
+        "l0_p06_cam_keyhole_profile",
+        "l0_p01_stadium_slot_profile"
+      ],
+      "l1_op": "l1_b06_multiview_intersect_sculpt",
+      "l2_ops": [
+        "l2_f10_vent_cooling_array",
+        "l2_f05_spline_relief_pocket",
+        "l2_f03_offset2d_stepped_pocket"
+      ],
+      "l3_op": "l3_s03_top_bottom_chamfer",
+      "faces": 47,
+      "aspect_max": 2.64,
+      "aspect_bucket": "medium",
+      "r100_rel_err": 2.334996013232171e-05,
+      "noop": {
+        "verdict": "pass",
+        "weighted_ineffective": 0.0,
+        "sandbox": "bwrap"
+      },
+      "hard80_strict": [],
+      "hard80_geo": [],
+      "code_lines": 55
+    },
+    {
+      "idx": 10,
+      "sample_id": "scale2400_topoop_00846_natural_s20262288",
+      "regime": "natural",
+      "sub_regime": "natural_blocky",
+      "l0_ops": [],
+      "l1_op": "l1_b10_hollow_channel_frame",
+      "l2_ops": [
+        "l2_f02_csk_rect_hole_array",
+        "l2_f06_stepped_boss_bore",
+        "l2_f15_swept_bypass_tube"
+      ],
+      "l3_op": "l3_s01_mirror_symmetry",
+      "faces": 116,
+      "aspect_max": 2.956,
+      "aspect_bucket": "medium",
+      "r100_rel_err": 4.336779115163836e-06,
+      "noop": {
+        "verdict": "pass",
+        "weighted_ineffective": 0.0,
+        "sandbox": "bwrap"
+      },
+      "hard80_strict": [],
+      "hard80_geo": [],
+      "code_lines": 68
+    },
+    {
+      "idx": 11,
+      "sample_id": "scale2400_topoop_00208_natural_s20262356",
+      "regime": "natural",
+      "sub_regime": "natural_medium_rotor",
+      "l0_ops": [],
+      "l1_op": "l1_w2_revolved_spoked_rotor",
+      "l2_ops": [
+        "l2_w2_shelled_cup_hood",
+        "l2_f13_oblique_angled_boss_cluster"
+      ],
+      "l3_op": null,
+      "faces": 96,
+      "aspect_max": 1.172,
+      "aspect_bucket": "blocky",
+      "r100_rel_err": 2.9215800133783886e-05,
+      "noop": {
+        "verdict": "pass",
+        "weighted_ineffective": 0.0,
+        "sandbox": "bwrap"
+      },
+      "hard80_strict": [],
+      "hard80_geo": [],
+      "code_lines": 107
+    },
+    {
+      "idx": 12,
+      "sample_id": "scale2400_topoop_01521_natural_s20264701",
+      "regime": "natural",
+      "sub_regime": "natural_blocky",
+      "l0_ops": [],
+      "l1_op": "l1_b09_oblique_beveled_housing",
+      "l2_ops": [
+        "l2_f09_ellipse_port_collar",
+        "l2_w2_shelled_cup_hood",
+        "l2_f11_shell_cavity_wall"
+      ],
+      "l3_op": "l3_s01_mirror_symmetry",
+      "faces": 120,
+      "aspect_max": 1.256,
+      "aspect_bucket": "blocky",
+      "r100_rel_err": 4.975396669095744e-06,
+      "noop": {
+        "verdict": "pass",
+        "weighted_ineffective": 0.0,
+        "sandbox": "bwrap"
+      },
+      "hard80_strict": [
+        "05_shell_cavity_housing"
+      ],
+      "hard80_geo": [
+        "05_shell_cavity_housing"
+      ],
+      "code_lines": 48
+    },
+    {
+      "idx": 13,
+      "sample_id": "scale2400_topoop_02222_hard_s20264737",
+      "regime": "hard",
+      "sub_regime": "hard_04_revolve_spoked",
+      "l0_ops": [],
+      "l1_op": "l1_b07_revolved_stepped_hub",
+      "l2_ops": [
+        "l2_f13_oblique_angled_boss_cluster",
+        "l2_w2_3axis_cnc_port_block",
+        "l2_f14_radial_spokes_or_fins",
+        "l2_f04_slotted_mount_cutouts",
+        "l2_f16_multiview_chamfer_sculpt"
+      ],
+      "l3_op": "l3_s04_mixed_edge_finish",
+      "faces": 187,
+      "aspect_max": 1.705,
+      "aspect_bucket": "blocky",
+      "r100_rel_err": 4.9697411122906486e-05,
+      "noop": {
+        "verdict": "review",
+        "weighted_ineffective": null,
+        "sandbox": "bwrap"
+      },
+      "hard80_strict": [
+        "01_oblique_multi_axis",
+        "04_revolve_spoked_hub",
+        "05_shell_cavity_housing"
+      ],
+      "hard80_geo": [
+        "01_oblique_multi_axis",
+        "04_revolve_spoked_hub",
+        "05_shell_cavity_housing"
+      ],
+      "code_lines": 144
+    },
+    {
+      "idx": 14,
+      "sample_id": "scale2400_topoop_01438_hard_s20264339",
+      "regime": "hard",
+      "sub_regime": "hard_08_hybrid_rare",
+      "l0_ops": [
+        "l0_p04_t_rail_profile",
+        "l0_p05_u_channel_profile"
+      ],
+      "l1_op": "l1_b04_freeform_loft_duct",
+      "l2_ops": [
+        "l2_f15_swept_bypass_tube",
+        "l2_w2_3axis_cnc_port_block",
+        "l2_f09_ellipse_port_collar",
+        "l2_f02_csk_rect_hole_array",
+        "l2_f01_cbore_bolt_ring"
+      ],
+      "l3_op": "l3_s02_vertical_edge_fillet",
+      "faces": 129,
+      "aspect_max": 1.055,
+      "aspect_bucket": "blocky",
+      "r100_rel_err": 6.461399387319488e-05,
+      "noop": {
+        "verdict": "review",
+        "weighted_ineffective": null,
+        "sandbox": "bwrap"
+      },
+      "hard80_strict": [
+        "02_freeform_loft_spline",
+        "03_sweep_torus_manifold",
+        "05_shell_cavity_housing",
+        "08_hybrid_rare_ops"
+      ],
+      "hard80_geo": [
+        "02_freeform_loft_spline",
+        "03_sweep_torus_manifold",
+        "05_shell_cavity_housing",
+        "08_hybrid_rare_ops"
+      ],
+      "code_lines": 135
+    },
+    {
+      "idx": 15,
+      "sample_id": "scale2400_topoop_00490_hard_s20261518",
+      "regime": "hard",
+      "sub_regime": "hard_03_sweep_manifold",
+      "l0_ops": [
+        "l0_p07_trilobe_flange_profile",
+        "l0_t02_ubend_return_path"
+      ],
+      "l1_op": "l1_b05_swept_manifold_body",
+      "l2_ops": [
+        "l2_f13_oblique_angled_boss_cluster",
+        "l2_f15_swept_bypass_tube",
+        "l2_f14_radial_spokes_or_fins",
+        "l2_w2_3axis_cnc_port_block"
+      ],
+      "l3_op": "l3_s02_vertical_edge_fillet",
+      "faces": 171,
+      "aspect_max": 1.299,
+      "aspect_bucket": "blocky",
+      "r100_rel_err": 1.3575127754705818e-05,
+      "noop": {
+        "verdict": "review",
+        "weighted_ineffective": null,
+        "sandbox": "bwrap"
+      },
+      "hard80_strict": [
+        "01_oblique_multi_axis",
+        "03_sweep_torus_manifold",
+        "05_shell_cavity_housing"
+      ],
+      "hard80_geo": [
+        "01_oblique_multi_axis",
+        "03_sweep_torus_manifold",
+        "05_shell_cavity_housing",
+        "07_prismatic_3axis_mech"
+      ],
+      "code_lines": 137
+    },
+    {
+      "idx": 16,
+      "sample_id": "scale2400_topoop_01007_hard_s20262543",
+      "regime": "hard",
+      "sub_regime": "hard_04_revolve_spoked",
+      "l0_ops": [],
+      "l1_op": "l1_w2_revolved_spoked_rotor",
+      "l2_ops": [
+        "l2_f15_swept_bypass_tube",
+        "l2_w2_3axis_cnc_port_block",
+        "l2_f13_oblique_angled_boss_cluster"
+      ],
+      "l3_op": null,
+      "faces": 194,
+      "aspect_max": 1.011,
+      "aspect_bucket": "blocky",
+      "r100_rel_err": 0.002125420381752292,
+      "noop": {
+        "verdict": "review",
+        "weighted_ineffective": null,
+        "sandbox": "bwrap"
+      },
+      "hard80_strict": [
+        "01_oblique_multi_axis",
+        "03_sweep_torus_manifold",
+        "04_revolve_spoked_hub",
+        "05_shell_cavity_housing"
+      ],
+      "hard80_geo": [
+        "01_oblique_multi_axis",
+        "03_sweep_torus_manifold",
+        "04_revolve_spoked_hub",
+        "05_shell_cavity_housing"
+      ],
+      "code_lines": 172
+    },
+    {
+      "idx": 17,
+      "sample_id": "scale2400_topoop_01930_hard_s20263774",
+      "regime": "hard",
+      "sub_regime": "hard_07_3axis_mech",
+      "l0_ops": [],
+      "l1_op": "l1_b09_oblique_beveled_housing",
+      "l2_ops": [
+        "l2_w2_3axis_cnc_port_block",
+        "l2_f12_cross_axis_bore_keyway",
+        "l2_w2_shelled_cup_hood",
+        "l2_f08_stiffening_gusset_ribs"
+      ],
+      "l3_op": null,
+      "faces": 111,
+      "aspect_max": 1.678,
+      "aspect_bucket": "blocky",
+      "r100_rel_err": 1.5944325274404036e-05,
+      "noop": {
+        "verdict": "pass",
+        "weighted_ineffective": 0.0,
+        "sandbox": "bwrap"
+      },
+      "hard80_strict": [
+        "05_shell_cavity_housing"
+      ],
+      "hard80_geo": [
+        "05_shell_cavity_housing"
+      ],
+      "code_lines": 107
+    },
+    {
+      "idx": 18,
+      "sample_id": "scale2400_topoop_01555_hard_s20262743",
+      "regime": "hard",
+      "sub_regime": "hard_06_multiview_sculpt",
+      "l0_ops": [
+        "l0_p05_u_channel_profile"
+      ],
+      "l1_op": "l1_b08_twist_helical_body",
+      "l2_ops": [
+        "l2_f14_radial_spokes_or_fins",
+        "l2_f16_multiview_chamfer_sculpt",
+        "l2_w2_3axis_cnc_port_block",
+        "l2_f13_oblique_angled_boss_cluster"
+      ],
+      "l3_op": "l3_s04_mixed_edge_finish",
+      "faces": 156,
+      "aspect_max": 1.013,
+      "aspect_bucket": "blocky",
+      "r100_rel_err": 1.4469996240222826e-05,
+      "noop": {
+        "verdict": "review",
+        "weighted_ineffective": null,
+        "sandbox": "bwrap"
+      },
+      "hard80_strict": [
+        "01_oblique_multi_axis",
+        "05_shell_cavity_housing",
+        "06_multiview_sculpt"
+      ],
+      "hard80_geo": [
+        "01_oblique_multi_axis",
+        "05_shell_cavity_housing",
+        "06_multiview_sculpt"
+      ],
+      "code_lines": 138
+    },
+    {
+      "idx": 19,
+      "sample_id": "scale2400_topoop_00923_creative_s20262388",
+      "regime": "creative",
+      "sub_regime": "creative_unconstrained",
+      "l0_ops": [
+        "l0_p05_u_channel_profile",
+        "l0_t01_arc_elbow_path"
+      ],
+      "l1_op": "l1_b05_swept_manifold_body",
+      "l2_ops": [
+        "l2_f09_ellipse_port_collar",
+        "l2_f10_vent_cooling_array",
+        "l2_f04_slotted_mount_cutouts"
+      ],
+      "l3_op": "l3_s04_mixed_edge_finish",
+      "faces": 53,
+      "aspect_max": 3.808,
+      "aspect_bucket": "medium",
+      "r100_rel_err": 4.185518475566141e-05,
+      "noop": {
+        "verdict": "pass",
+        "weighted_ineffective": 0.0,
+        "sandbox": "bwrap"
+      },
+      "hard80_strict": [],
+      "hard80_geo": [],
+      "code_lines": 56
+    },
+    {
+      "idx": 20,
+      "sample_id": "scale2400_topoop_01663_creative_s20263623",
+      "regime": "creative",
+      "sub_regime": "creative_unconstrained",
+      "l0_ops": [
+        "l0_p08_chamfered_poly_profile"
+      ],
+      "l1_op": "l1_b03_stepped_dual_extrude",
+      "l2_ops": [
+        "l2_f06_stepped_boss_bore",
+        "l2_w2_shelled_cup_hood",
+        "l2_f07_twin_mount_ears"
+      ],
+      "l3_op": "l3_s04_mixed_edge_finish",
+      "faces": 44,
+      "aspect_max": 1.21,
+      "aspect_bucket": "blocky",
+      "r100_rel_err": 3.427528306758632e-05,
+      "noop": {
+        "verdict": "pass",
+        "weighted_ineffective": 0.0,
+        "sandbox": "bwrap"
+      },
+      "hard80_strict": [],
+      "hard80_geo": [],
+      "code_lines": 52
+    },
+    {
+      "idx": 21,
+      "sample_id": "scale2400_topoop_01271_creative_s20262959",
+      "regime": "creative",
+      "sub_regime": "creative_unconstrained",
+      "l0_ops": [],
+      "l1_op": "l1_b07_revolved_stepped_hub",
+      "l2_ops": [
+        "l2_f06_stepped_boss_bore",
+        "l2_w2_3axis_cnc_port_block",
+        "l2_f13_oblique_angled_boss_cluster",
+        "l2_f04_slotted_mount_cutouts"
+      ],
+      "l3_op": "l3_s02_vertical_edge_fillet",
+      "faces": 131,
+      "aspect_max": 1.054,
+      "aspect_bucket": "blocky",
+      "r100_rel_err": 9.333648198150967e-06,
+      "noop": {
+        "verdict": "pass",
+        "weighted_ineffective": 0.0,
+        "sandbox": "bwrap"
+      },
+      "hard80_strict": [],
+      "hard80_geo": [],
+      "code_lines": 117
+    },
+    {
+      "idx": 22,
+      "sample_id": "scale2400_topoop_00791_creative_s20262181",
+      "regime": "creative",
+      "sub_regime": "creative_unconstrained",
+      "l0_ops": [],
+      "l1_op": "l1_b10_hollow_channel_frame",
+      "l2_ops": [
+        "l2_f03_offset2d_stepped_pocket",
+        "l2_f06_stepped_boss_bore",
+        "l2_f04_slotted_mount_cutouts",
+        "l2_f13_oblique_angled_boss_cluster"
+      ],
+      "l3_op": "l3_s01_mirror_symmetry",
+      "faces": 168,
+      "aspect_max": 2.448,
+      "aspect_bucket": "blocky",
+      "r100_rel_err": 2.222349379280786e-05,
+      "noop": {
+        "verdict": "pass",
+        "weighted_ineffective": 0.0,
+        "sandbox": "bwrap"
+      },
+      "hard80_strict": [],
+      "hard80_geo": [
+        "01_oblique_multi_axis"
+      ],
+      "code_lines": 84
+    },
+    {
+      "idx": 23,
+      "sample_id": "scale2400_topoop_01699_creative_s20263692",
+      "regime": "creative",
+      "sub_regime": "creative_unconstrained",
+      "l0_ops": [
+        "l0_p10_ellipse_flange_profile",
+        "l0_p06_cam_keyhole_profile"
+      ],
+      "l1_op": "l1_b06_multiview_intersect_sculpt",
+      "l2_ops": [
+        "l2_f08_stiffening_gusset_ribs",
+        "l2_w2_shelled_cup_hood",
+        "l2_f10_vent_cooling_array"
+      ],
+      "l3_op": "l3_s01_mirror_symmetry",
+      "faces": 44,
+      "aspect_max": 1.371,
+      "aspect_bucket": "blocky",
+      "r100_rel_err": 2.2837968003557308e-05,
+      "noop": {
+        "verdict": "pass",
+        "weighted_ineffective": 0.0,
+        "sandbox": "bwrap"
+      },
+      "hard80_strict": [],
+      "hard80_geo": [
+        "05_shell_cavity_housing"
+      ],
+      "code_lines": 44
+    },
+    {
+      "idx": 24,
+      "sample_id": "scale2400_topoop_01559_creative_s20263465",
+      "regime": "creative",
+      "sub_regime": "creative_unconstrained",
+      "l0_ops": [
+        "l0_p05_u_channel_profile"
+      ],
+      "l1_op": "l1_w2_thin_slotted_sheet_plate",
+      "l2_ops": [
+        "l2_f16_multiview_chamfer_sculpt",
+        "l2_f12_cross_axis_bore_keyway",
+        "l2_f14_radial_spokes_or_fins"
+      ],
+      "l3_op": "l3_s03_top_bottom_chamfer",
+      "faces": 47,
+      "aspect_max": 15.695,
+      "aspect_bucket": "thin",
+      "r100_rel_err": 4.2953921673927195e-05,
+      "noop": {
+        "verdict": "pass",
+        "weighted_ineffective": 1.0,
+        "sandbox": "bwrap"
+      },
+      "hard80_strict": [],
+      "hard80_geo": [],
+      "code_lines": 69
+    }
+  ],
+  "noop_audited": 32,
+  "noop_verdicts": {
+    "pass": 26,
+    "review": 6
+  },
+  "build_failures": [],
+  "outputs": {
+    "html_gallery": "/shared/ericd/compobrep_synth_20261224/runs/topoop_review_gallery/index.html",
+    "contact_sheet_cross_composition": "/shared/ericd/compobrep_synth_20261224/runs/topoop_review_gallery/contact_sheet_cross_composition.png",
+    "contact_sheet_topoop_24": "/shared/ericd/compobrep_synth_20261224/runs/topoop_review_gallery/contact_sheet_topoop_24.png",
+    "samples_24_dir": "/shared/ericd/compobrep_synth_20261224/runs/topoop_review_gallery/samples_24",
+    "samples_24_count": 24,
+    "samples_cross_host_dir": "/shared/ericd/compobrep_synth_20261224/runs/topoop_review_gallery/samples_cross_host",
+    "samples_cross_host_count": 8
+  },
+  "elapsed_seconds": 55.43
+}

@@ -1,0 +1,414 @@
+{
+  "library_counts": {
+    "total": 48,
+    "L0_profile": 10,
+    "L0_path": 4,
+    "L1": 12,
+    "L2": 18,
+    "L3": 4
+  },
+  "llm_usage": {
+    "n_calls": 65,
+    "n_ok": 64,
+    "n_errors": 1,
+    "input_tokens": 410549,
+    "output_tokens": 38955,
+    "reasoning_tokens": 4052,
+    "total_latency_s": 1323.51,
+    "calls_per_op": 1.354
+  },
+  "ablation_summary": {
+    "turn_1": {
+      "n_ops": 48,
+      "pass_count": 33,
+      "pass_rate": 0.6875,
+      "valid_rate_mean": 0.7101,
+      "noop_pass_rate_mean": 1.0,
+      "noop_ineff_mean": 0.0,
+      "active_edit_rate_mean": 0.7199,
+      "dead_param_rate_mean": 0.2801,
+      "gate_fail_counts": {
+        "gate2_geometry_editability": 14,
+        "gate1_hygiene": 13,
+        "gate3_noop": 13,
+        "llm_error": 1
+      }
+    },
+    "final": {
+      "n_ops": 48,
+      "pass_count": 48,
+      "pass_rate": 1.0,
+      "valid_rate_mean": 0.9844,
+      "noop_pass_rate_mean": 1.0,
+      "noop_ineff_mean": 0.0,
+      "active_edit_rate_mean": 1.0,
+      "dead_param_rate_mean": 0.0,
+      "gate_fail_counts": {}
+    },
+    "delta": {
+      "pass_rate": 0.3125,
+      "valid_rate_mean": 0.2743,
+      "noop_pass_rate_mean": 0.0,
+      "noop_ineff_mean": 0.0,
+      "active_edit_rate_mean": 0.2801,
+      "dead_param_rate_mean": -0.2801
+    },
+    "by_layer": {
+      "L0": {
+        "turn_1": {
+          "n_ops": 14,
+          "pass_count": 14,
+          "pass_rate": 1.0,
+          "valid_rate_mean": 1.0,
+          "noop_pass_rate_mean": 1.0,
+          "noop_ineff_mean": 0.0,
+          "active_edit_rate_mean": 1.0,
+          "dead_param_rate_mean": 0.0,
+          "gate_fail_counts": {}
+        },
+        "final": {
+          "n_ops": 14,
+          "pass_count": 14,
+          "pass_rate": 1.0,
+          "valid_rate_mean": 1.0,
+          "noop_pass_rate_mean": 1.0,
+          "noop_ineff_mean": 0.0,
+          "active_edit_rate_mean": 1.0,
+          "dead_param_rate_mean": 0.0,
+          "gate_fail_counts": {}
+        }
+      },
+      "L1": {
+        "turn_1": {
+          "n_ops": 12,
+          "pass_count": 6,
+          "pass_rate": 0.5,
+          "valid_rate_mean": 0.5114,
+          "noop_pass_rate_mean": 1.0,
+          "noop_ineff_mean": 0.0,
+          "active_edit_rate_mean": 0.5455,
+          "dead_param_rate_mean": 0.4545,
+          "gate_fail_counts": {
+            "gate1_hygiene": 5,
+            "gate2_geometry_editability": 5,
+            "gate3_noop": 5,
+            "llm_error": 1
+          }
+        },
+        "final": {
+          "n_ops": 12,
+          "pass_count": 12,
+          "pass_rate": 1.0,
+          "valid_rate_mean": 0.9583,
+          "noop_pass_rate_mean": 1.0,
+          "noop_ineff_mean": 0.0,
+          "active_edit_rate_mean": 1.0,
+          "dead_param_rate_mean": 0.0,
+          "gate_fail_counts": {}
+        }
+      },
+      "L2": {
+        "turn_1": {
+          "n_ops": 18,
+          "pass_count": 10,
+          "pass_rate": 0.5556,
+          "valid_rate_mean": 0.6042,
+          "noop_pass_rate_mean": 1.0,
+          "noop_ineff_mean": 0.0,
+          "active_edit_rate_mean": 0.6018,
+          "dead_param_rate_mean": 0.3982,
+          "gate_fail_counts": {
+            "gate2_geometry_editability": 8,
+            "gate1_hygiene": 7,
+            "gate3_noop": 7
+          }
+        },
+        "final": {
+          "n_ops": 18,
+          "pass_count": 18,
+          "pass_rate": 1.0,
+          "valid_rate_mean": 0.9931,
+          "noop_pass_rate_mean": 1.0,
+          "noop_ineff_mean": 0.0,
+          "active_edit_rate_mean": 1.0,
+          "dead_param_rate_mean": 0.0,
+          "gate_fail_counts": {}
+        }
+      },
+      "L3": {
+        "turn_1": {
+          "n_ops": 4,
+          "pass_count": 3,
+          "pass_rate": 0.75,
+          "valid_rate_mean": 0.7188,
+          "noop_pass_rate_mean": 1.0,
+          "noop_ineff_mean": 0.0,
+          "active_edit_rate_mean": 0.75,
+          "dead_param_rate_mean": 0.25,
+          "gate_fail_counts": {
+            "gate1_hygiene": 1,
+            "gate2_geometry_editability": 1,
+            "gate3_noop": 1
+          }
+        },
+        "final": {
+          "n_ops": 4,
+          "pass_count": 4,
+          "pass_rate": 1.0,
+          "valid_rate_mean": 0.9688,
+          "noop_pass_rate_mean": 1.0,
+          "noop_ineff_mean": 0.0,
+          "active_edit_rate_mean": 1.0,
+          "dead_param_rate_mean": 0.0,
+          "gate_fail_counts": {}
+        }
+      }
+    }
+  },
+  "wave1_deficit_summary": {
+    "preview_meta": {
+      "library_dir": "/home/ubuntu/ericd/cad_static_synthesis/topoop/library",
+      "n_operators_loaded": 44,
+      "counts_by_layer": {
+        "L0_profile": 10,
+        "L0_path": 4,
+        "L1": 10,
+        "L2": 16,
+        "L3": 4
+      },
+      "attempted": 300,
+      "valid": 297,
+      "yield_rate": 0.99,
+      "by_regime": {
+        "concise": {
+          "attempted": 75,
+          "valid": 75,
+          "yield_rate": 1.0
+        },
+        "natural": {
+          "attempted": 90,
+          "valid": 90,
+          "yield_rate": 1.0
+        },
+        "hard": {
+          "attempted": 90,
+          "valid": 87,
+          "yield_rate": 0.9667
+        },
+        "creative": {
+          "attempted": 45,
+          "valid": 45,
+          "yield_rate": 1.0
+        }
+      },
+      "fail_reasons": {
+        "compose_failed": 3
+      },
+      "unique_ast_hashes": 291,
+      "unique_ast_ratio": 0.9798,
+      "unique_behavior_cells": 141,
+      "elapsed_s": 124.57
+    },
+    "aspect_distribution": {
+      "counts": {
+        "thin": 50,
+        "medium": 30,
+        "blocky": 217
+      },
+      "fracs": {
+        "thin": 0.1684,
+        "medium": 0.101,
+        "blocky": 0.7306
+      },
+      "target_natural_fracs": {
+        "thin": 0.3333,
+        "medium": 0.3333,
+        "blocky": 0.3333
+      }
+    },
+    "selected_wave2_specs": []
+  },
+  "curated_audit_scripts": [
+    {
+      "regime": "concise",
+      "ops_used": [
+        {
+          "layer": "L0",
+          "op_id": "l0_p07_trilobe_flange_profile",
+          "role": "profile_1"
+        },
+        {
+          "layer": "L1",
+          "op_id": "l1_b02_prismatic_extrude",
+          "faces": 3
+        },
+        {
+          "layer": "L2",
+          "op_id": "l2_f07_twin_mount_ears",
+          "port": "faces(\">Z\")",
+          "delta": "ok:dvol=0.0009,darea=0.0495,dfaces=+16",
+          "faces": 19
+        },
+        {
+          "layer": "L2",
+          "op_id": "l2_f15_swept_bypass_tube",
+          "port": "body_cross_axis",
+          "delta": "ok:dvol=0.0256,darea=0.0888,dfaces=+3",
+          "faces": 22
+        },
+        {
+          "layer": "L2",
+          "op_id": "l2_f13_oblique_angled_boss_cluster",
+          "port": "body_oblique",
+          "delta": "ok:dvol=0.1425,darea=0.2841,dfaces=+14",
+          "faces": 36
+        },
+        {
+          "layer": "L3",
+          "op_id": "l3_s03_top_bottom_chamfer",
+          "port": "edges(\">Y\")",
+          "delta": "ok:dvol=0.0001,darea=0.0002,dfaces=+1",
+          "faces": 37
+        }
+      ],
+      "faces": 37,
+      "r100_rel_err": null,
+      "datum_origin_gap": null,
+      "hygiene_ok": true,
+      "hygiene_issues": [],
+      "active_edit_rate": 1.0,
+      "dead_param_rate": 0.0,
+      "noop_status": "ok",
+      "noop_ineff": 0.0,
+      "code": "import cadquery as cq\nimport math\n\nbase_r = 45.29\npris_h = 88.13\near_r = 4.4\near_h = 3.27\nbore_d = 4.6\nseat_depth = 28.6\nspan = 21.71\ntube_r = 6.82\narch_h = 36.16\nboss_length = 103.36\nboss_radius = 16.81\nbore_radius = 10.05\nbore_depth = 31.03\ntbch_c = 1.12\nn_lobes = 4\nlobe_ratio = 0.26\nn_pts = 24\near_count = 4\near_phase = 45\npitch_ratio = 1.93\nboss_count = 2\ntilt_deg = 27.18\nclock_deg = 16.14\n\nlobe_amp = base_r * lobe_ratio\nangle_step = 2 * math.pi / n_pts\npitch_r = ear_r * pitch_ratio\ndrill_depth = ear_h + seat_depth\nstraight_h = arch_h - span\ntilt_rad = math.radians(tilt_deg)\nradial_component = math.sin(tilt_rad)\naxial_component = math.cos(tilt_rad)\nclock_rad = math.radians(clock_deg)\nangular_pitch = 2 * math.pi / boss_count\nboss_diameter = 2 * boss_radius\ndrill_clearance = 0.15 * bore_radius\ndrill_start = boss_length + drill_clearance\ndrill_travel = bore_depth + drill_clearance\n\npts = []\nfor i in range(n_pts):\n    theta = i * angle_step\n    radius = base_r + lobe_amp * math.cos(n_lobes * theta)\n    pts.append((radius * math.cos(theta), radius * math.sin(theta)))\nresult = cq.Workplane(\"XY\").spline(pts, periodic=True).close().extrude(pris_h)\nresult = result.faces(\">Z\").workplane().polarArray(pitch_r, ear_phase, 360, ear_count).circle(ear_r).extrude(ear_h)\nresult = result.transformed(offset=(0, 0, ear_h)).polarArray(pitch_r, ear_phase, 360, ear_count).hole(bore_d, depth=drill_depth)\nhost_box = result.findSolid().BoundingBox()\nseat = host_box.center\nleg_h = host_box.zmax - seat.z + straight_h\narch_path = (cq.Workplane(\"XZ\", origin=seat.toTuple())\n             .moveTo(-span, 0)\n             .lineTo(-span, leg_h)\n             .threePointArc((0, leg_h + span), (span, leg_h))\n             .lineTo(span, 0))\nbypass = (cq.Workplane(\"XY\", origin=seat.toTuple())\n          .center(-span, 0)\n          .circle(tube_r)\n          .sweep(arch_path, isFrenet=False))\nresult = result.union(bypass)\ncluster_center = result.val().BoundingBox().center.toTuple()\nfor i in range(boss_count):\n    azimuth = clock_rad + i * angular_pitch\n    radial_x = math.cos(azimuth)\n    radial_y = math.sin(azimuth)\n    boss_axis = (radial_component * radial_x, radial_component * radial_y, axial_component)\n    tangent = (-radial_y, radial_x, 0)\n    boss_plane = cq.Plane(origin=cluster_center, xDir=tangent, normal=boss_axis)\n    boss = cq.Workplane(boss_plane).polygon(6, boss_diameter).extrude(boss_length)\n    result = result.union(boss)\n    drill = cq.Workplane(boss_plane).transformed(offset=(0, 0, drill_start)).circle(bore_radius).extrude(-drill_travel)\n    result = result.cut(drill)\nresult = result.edges(\">Y\").chamfer(tbch_c)\n"
+    },
+    {
+      "regime": "natural",
+      "ops_used": [
+        {
+          "layer": "L1",
+          "op_id": "l1_b07_revolved_stepped_hub",
+          "faces": 7
+        },
+        {
+          "layer": "L2",
+          "op_id": "l2_f04_slotted_mount_cutouts",
+          "port": "faces(\">Z\")",
+          "delta": "ok:dvol=0.0253,darea=0.0757,dfaces=+10",
+          "faces": 17
+        },
+        {
+          "layer": "L2",
+          "op_id": "l2_w2_3axis_cnc_port_block",
+          "port": "body_cross_axis",
+          "delta": "ok:dvol=0.4393,darea=0.3251,dfaces=+72",
+          "faces": 89
+        },
+        {
+          "layer": "L2",
+          "op_id": "l2_f05_spline_relief_pocket",
+          "port": "faces(\">Y\")",
+          "delta": "ok:dvol=0.0030,darea=0.0089,dfaces=+2",
+          "faces": 91
+        },
+        {
+          "layer": "L3",
+          "op_id": "l3_s02_vertical_edge_fillet",
+          "port": "edges(\">Z and |X\")",
+          "delta": "ok:dvol=0.0001,darea=0.0015,dfaces=+8",
+          "faces": 99
+        }
+      ],
+      "faces": 99,
+      "r100_rel_err": null,
+      "datum_origin_gap": null,
+      "hygiene_ok": true,
+      "hygiene_issues": [],
+      "active_edit_rate": 1.0,
+      "dead_param_rate": 0.0,
+      "noop_status": "ok",
+      "noop_ineff": 0.0,
+      "code": "import cadquery as cq\nimport math\n\nflange_r = 71.76\nflange_t = 23.36\nwaist_r = 41.21\nwaist_h = 18.23\nshoulder_h = 11.91\ncrown_r = 53.06\ncrown_h = 27.36\nslot_l = 33.65\nslot_w = 10.33\nslot_d = 31.22\nfront_width = 81.58\nside_width = 79.96\npad_height = 49.12\nprojection = 19.93\npock_r = 8.59\npock_d = 14.47\nvfil_r = 2.16\nslot_count = 2\npitch_ratio = 1.78\nstep_ratio = 0.66\ncap_ratio = 0.83\nbevel_ratio = 0.08\nbore_ratio = 0.19\npocket_ratio = 0.17\nlobes = 4\npoint_count = 20\nlobe_ratio = 0.12\nphase_deg = 18.9\n\nwaist_top = flange_t + waist_h\nshoulder_top = waist_top + shoulder_h\nhub_h = shoulder_top + crown_h\nslot_pitch = pitch_ratio * slot_w\ngauge = min(front_width, side_width, pad_height)\nshoulder = projection * step_ratio\ncap_depth = projection - shoulder\ncap_height = pad_height * cap_ratio\ncorner_bevel = gauge * bevel_ratio\nlip_bevel = min(0.22 * cap_depth, 0.035 * gauge)\nfront_cap_width = front_width * cap_ratio\nside_cap_width = side_width * cap_ratio\nfront_bore_d = gauge * bore_ratio\nside_bore_d = 0.78 * front_bore_d\npocket_length = 0.42 * gauge\npocket_width = 0.30 * gauge\npocket_depth = projection * pocket_ratio\nfastener_d = 0.085 * gauge\nhead_d = 0.155 * gauge\nhead_depth = 0.42 * cap_depth\nfastener_depth = 0.86 * projection\nfront_pitch = 0.59 * front_width\nside_pitch = 0.59 * side_width\nvertical_d = 0.105 * gauge\ndrill_station = 0.48 * shoulder\ndrill_reach = 0.65 * pad_height\nangle_step = 2 * math.pi / point_count\nphase = math.radians(phase_deg)\n\nsection = [(0, 0), (flange_r, 0), (flange_r, flange_t), (waist_r, flange_t), (waist_r, waist_top), (crown_r, shoulder_top), (crown_r, hub_h), (0, hub_h)]\nresult = cq.Workplane(\"XZ\").polyline(section).close().revolve(360, (0, 0, 0), (0, 1, 0))\nresult = result.faces(\">Z\").workplane().rarray(slot_l, slot_pitch, 1, slot_count).slot2D(slot_l, slot_w).cutBlind(-slot_d)\nstock_bounds = result.val().BoundingBox()\nstock_center = stock_bounds.center\nfront_reach = 0.5 * stock_bounds.ylen + shoulder\nside_reach = 0.5 * stock_bounds.xlen + shoulder\nfront_pad = cq.Workplane(\"XZ\", origin=stock_center.toTuple()).rect(front_width, pad_height).extrude(front_reach).edges(\"|Y\").chamfer(corner_bevel)\nfront_pad = front_pad.faces(\"<Y\").workplane(centerOption=\"CenterOfBoundBox\").rect(front_cap_width, cap_height).extrude(cap_depth)\nfront_pad = front_pad.faces(\"<Y\").edges().chamfer(lip_bevel)\nside_pad = cq.Workplane(\"YZ\", origin=stock_center.toTuple()).rect(side_width, pad_height).extrude(side_reach).edges(\"|X\").chamfer(corner_bevel)\nside_pad = side_pad.faces(\">X\").workplane(centerOption=\"CenterOfBoundBox\").rect(side_cap_width, cap_height).extrude(cap_depth)\nside_pad = side_pad.faces(\">X\").edges().chamfer(lip_bevel)\nresult = result.union(front_pad)\nresult = result.union(side_pad)\nresult = result.faces(\"<Y\").workplane(centerOption=\"CenterOfBoundBox\").slot2D(pocket_length, pocket_width, angle=90).cutBlind(-pocket_depth)\nresult = result.faces(\"<Y\").workplane(centerOption=\"CenterOfBoundBox\").hole(front_bore_d)\nresult = result.faces(\"<Y\").workplane(centerOption=\"CenterOfBoundBox\").pushPoints([(-front_pitch / 2, 0), (front_pitch / 2, 0)]).cboreHole(fastener_d, head_d, head_depth, depth=fastener_depth)\nresult = result.faces(\">X\").workplane(centerOption=\"CenterOfBoundBox\").slot2D(pocket_length, pocket_width, angle=90).cutBlind(-pocket_depth)\nresult = result.faces(\">X\").workplane(centerOption=\"CenterOfBoundBox\").hole(side_bore_d)\nresult = result.faces(\">X\").workplane(centerOption=\"CenterOfBoundBox\").pushPoints([(-side_pitch / 2, 0), (side_pitch / 2, 0)]).cboreHole(fastener_d, head_d, head_depth, depth=fastener_depth)\nfront_station = -0.5 * stock_bounds.ylen - drill_station\nside_station = 0.5 * stock_bounds.xlen + drill_station\nflange_drills = [(-0.18 * front_width, front_station), (0.18 * front_width, front_station), (side_station, -0.18 * side_width), (side_station, 0.18 * side_width)]\nvertical_tools = cq.Workplane(\"XY\", origin=stock_center.toTuple()).pushPoints(flange_drills).circle(vertical_d / 2).extrude(drill_reach, both=True)\nresult = result.cut(vertical_tools)\npts = []\nfor i in range(point_count):\n    theta = i * angle_step\n    radius = pock_r * (1 + lobe_ratio * math.cos(lobes * theta))\n    pts.append((radius * math.cos(theta + phase), radius * math.sin(theta + phase)))\nresult = result.faces(\">Y\").workplane(centerOption=\"CenterOfMass\").spline(pts, periodic=True).close().cutBlind(-pock_d)\nresult = result.edges(\">Z and |X\").fillet(vfil_r)\n"
+    },
+    {
+      "regime": "hard",
+      "ops_used": [
+        {
+          "layer": "L1",
+          "op_id": "l1_b07_revolved_stepped_hub",
+          "faces": 7
+        },
+        {
+          "layer": "L2",
+          "op_id": "l2_f04_slotted_mount_cutouts",
+          "port": "faces(\">Z\")",
+          "delta": "ok:dvol=0.0314,darea=0.1033,dfaces=+10",
+          "faces": 17
+        },
+        {
+          "layer": "L2",
+          "op_id": "l2_f07_twin_mount_ears",
+          "port": "faces(\"<Y\")",
+          "delta": "ok:dvol=0.0003,darea=0.0091,dfaces=+16",
+          "faces": 33
+        },
+        {
+          "layer": "L3",
+          "op_id": "l3_s04_mixed_edge_finish",
+          "port": "edges(\"<Z\")",
+          "delta": "ok:dvol=0.0009,darea=0.0096,dfaces=+9",
+          "faces": 42
+        }
+      ],
+      "faces": 42,
+      "r100_rel_err": null,
+      "datum_origin_gap": null,
+      "hygiene_ok": true,
+      "hygiene_issues": [],
+      "active_edit_rate": 1.0,
+      "dead_param_rate": 0.0,
+      "noop_status": "ok",
+      "noop_ineff": 0.0,
+      "code": "import cadquery as cq\n\nflange_r = 92.14\nflange_t = 26.3\nwaist_r = 48.58\nwaist_h = 26.47\nshoulder_h = 16.47\ncrown_r = 73.29\ncrown_h = 55.59\nslot_l = 44.75\nslot_w = 12.32\nslot_d = 61.41\near_r = 2.84\near_h = 2.27\nbore_d = 3.09\nseat_depth = 25.5\nmxef_r = 3.68\nmxef_c = 3.2\nslot_count = 2\npitch_ratio = 1.83\near_count = 4\near_phase = 45\nrear_pitch_ratio = 1.99\n\nwaist_top = flange_t + waist_h\nshoulder_top = waist_top + shoulder_h\nhub_h = shoulder_top + crown_h\nslot_pitch = pitch_ratio * slot_w\npitch_r = ear_r * rear_pitch_ratio\ndrill_depth = ear_h + seat_depth\n\nsection = [(0, 0), (flange_r, 0), (flange_r, flange_t), (waist_r, flange_t), (waist_r, waist_top), (crown_r, shoulder_top), (crown_r, hub_h), (0, hub_h)]\nresult = cq.Workplane(\"XZ\").polyline(section).close().revolve(360, (0, 0, 0), (0, 1, 0))\nresult = result.faces(\">Z\").workplane().rarray(slot_l, slot_pitch, 1, slot_count).slot2D(slot_l, slot_w).cutBlind(-slot_d)\nresult = result.faces(\"<Y\").workplane(centerOption=\"CenterOfMass\").polarArray(pitch_r, ear_phase, 360, ear_count).circle(ear_r).extrude(ear_h)\nresult = result.transformed(offset=(0, 0, ear_h)).polarArray(pitch_r, ear_phase, 360, ear_count).hole(bore_d, depth=drill_depth)\nresult = result.edges(\"<Z\").fillet(mxef_r)\nresult = result.edges(\">Y\").chamfer(mxef_c)\n"
+    },
+    {
+      "regime": "creative",
+      "ops_used": [
+        {
+          "layer": "L0",
+          "op_id": "l0_p05_u_channel_profile",
+          "role": "profile_1"
+        },
+        {
+          "layer": "L1",
+          "op_id": "l1_b08_twist_helical_body",
+          "faces": 10
+        },
+        {
+          "layer": "L2",
+          "op_id": "l2_f15_swept_bypass_tube",
+          "port": "body_cross_axis",
+          "delta": "ok:dvol=0.1258,darea=0.1724,dfaces=+5",
+          "faces": 15
+        },
+        {
+          "layer": "L3",
+          "op_id": "l3_s02_vertical_edge_fillet",
+          "port": "edges(\">X\")",
+          "delta": "ok:dvol=0.0009,darea=0.0033,dfaces=+1",
+          "faces": 16
+        }
+      ],
+      "faces": 16,
+      "r100_rel_err": null,
+      "datum_origin_gap": null,
+      "hygiene_ok": true,
+      "hygiene_issues": [],
+      "active_edit_rate": 1.0,
+      "dead_param_rate": 0.0,
+      "noop_status": "ok",
+      "noop_ineff": 0.0,
+      "code": "import cadquery as cq\n\nchannel_w = 93.56\nchannel_h = 96.82\nwall_t = 12.13\nweb_t = 19.03\ntwst_h = 111.91\nspan = 31.83\ntube_r = 8.32\narch_h = 46.51\nvfil_r = 3.48\ntwist_deg = 54.73\n\nhalf_w = channel_w / 2\nhalf_h = channel_h / 2\ninner_x = half_w - wall_t\nfloor_y = web_t - half_h\nstraight_h = arch_h - span\n\nresult = cq.Workplane(\"XY\").moveTo(-half_w, -half_h).lineTo(half_w, -half_h).lineTo(half_w, half_h).lineTo(inner_x, half_h).lineTo(inner_x, floor_y).lineTo(-inner_x, floor_y).lineTo(-inner_x, half_h).lineTo(-half_w, half_h).close().twistExtrude(twst_h, twist_deg)\nhost_box = result.findSolid().BoundingBox()\nseat = host_box.center\nleg_h = host_box.zmax - seat.z + straight_h\narch_path = (cq.Workplane(\"XZ\", origin=seat.toTuple())\n             .moveTo(-span, 0)\n             .lineTo(-span, leg_h)\n             .threePointArc((0, leg_h + span), (span, leg_h))\n             .lineTo(span, 0))\nbypass = (cq.Workplane(\"XY\", origin=seat.toTuple())\n          .center(-span, 0)\n          .circle(tube_r)\n          .sweep(arch_path, isFrenet=False))\nresult = result.union(bypass)\nresult = result.edges(\">X\").fillet(vfil_r)\n"
+    }
+  ]
+}
