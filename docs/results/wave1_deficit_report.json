@@ -1,0 +1,660 @@
+{
+  "sample_meta": {
+    "n_grammars": 16,
+    "n_per_grammar": 24,
+    "attempted": 384,
+    "valid": 384,
+    "valid_rate": 1.0,
+    "fail_reasons": {},
+    "per_grammar_valid": {
+      "g01_concise_stepped_plate": "24/24",
+      "g02_concise_multiplane_bracket": "24/24",
+      "g03_concise_arc_contour_link": "24/24",
+      "g04_concise_turned_collar_block": "24/24",
+      "g05_nat_thin_flanged_plate": "24/24",
+      "g06_nat_thin_sheet_bracket": "24/24",
+      "g07_nat_thin_slotted_rail_frame": "24/24",
+      "g08_nat_med_pillow_bearing_block": "24/24",
+      "g09_nat_med_stepped_flange_coupling": "24/24",
+      "g10_nat_med_port_manifold_block": "24/24",
+      "g11_nat_blocky_machined_housing": "24/24",
+      "g12_nat_blocky_clevis_fork_joint": "24/24",
+      "g13_hard_t01_oblique_hub_manifold": "24/24",
+      "g14_hard_t02_freeform_loft_duct": "24/24",
+      "g15_hard_t03_sweep_torus_elbow": "24/24",
+      "g16_hard_t05_shell_cavity_housing": "24/24"
+    },
+    "elapsed_s": 33.6
+  },
+  "wave1_aspect_counts": {
+    "thin": 102,
+    "medium": 122,
+    "blocky": 160
+  },
+  "wave1_aspect_fracs": {
+    "thin": 0.2656,
+    "medium": 0.3177,
+    "blocky": 0.4167
+  },
+  "target_natural_aspect_fracs": {
+    "thin": 0.3333,
+    "medium": 0.3333,
+    "blocky": 0.3333
+  },
+  "wave1_geo_quantiles": {
+    "faces": {
+      "n": 384,
+      "min": 7.0,
+      "p10": 17.0,
+      "p25": 25.0,
+      "p50": 48.0,
+      "p75": 91.0,
+      "p90": 133.0,
+      "max": 195.0,
+      "mean": 62.1771
+    },
+    "min_ext": {
+      "n": 384,
+      "min": 0.021,
+      "p10": 0.0475,
+      "p25": 0.1148,
+      "p50": 0.3364,
+      "p75": 0.584,
+      "p90": 0.7653,
+      "max": 0.9905,
+      "mean": 0.38
+    },
+    "h_dir": {
+      "n": 384,
+      "min": -0.0,
+      "p10": 0.4963,
+      "p25": 0.8313,
+      "p50": 1.2864,
+      "p75": 1.7387,
+      "p90": 2.4252,
+      "max": 4.4221,
+      "mean": 1.4288
+    },
+    "curved_ratio": {
+      "n": 384,
+      "min": 0.0667,
+      "p10": 0.2632,
+      "p25": 0.331,
+      "p50": 0.4627,
+      "p75": 0.5454,
+      "p90": 0.6396,
+      "max": 0.8261,
+      "mean": 0.4447
+    },
+    "oblique_area": {
+      "n": 384,
+      "min": 0.0,
+      "p10": 0.0,
+      "p25": 0.0,
+      "p50": 0.0135,
+      "p75": 0.086,
+      "p90": 0.1959,
+      "max": 0.8506,
+      "mean": 0.0868
+    },
+    "solid_fill": {
+      "n": 384,
+      "min": 0.0353,
+      "p10": 0.1041,
+      "p25": 0.171,
+      "p50": 0.3533,
+      "p75": 0.462,
+      "p90": 0.5628,
+      "max": 0.8453,
+      "mean": 0.3378
+    }
+  },
+  "ref_grabcad_natural_quantiles": {
+    "faces": {
+      "n": 300,
+      "min": 12.0,
+      "p10": 27.0,
+      "p25": 39.0,
+      "p50": 63.0,
+      "p75": 106.75,
+      "p90": 203.6,
+      "max": 1084.0,
+      "mean": 100.76667
+    },
+    "min_ext": {
+      "n": 300,
+      "min": 0.00197,
+      "p10": 0.04958,
+      "p25": 0.11711,
+      "p50": 0.25596,
+      "p75": 0.44884,
+      "p90": 0.65577,
+      "max": 1.0,
+      "mean": 0.30926
+    },
+    "h_dir": {
+      "n": 300,
+      "min": -0.0,
+      "p10": 0.34244,
+      "p25": 0.79736,
+      "p50": 1.27649,
+      "p75": 1.67405,
+      "p90": 2.12553,
+      "max": 2.75137,
+      "mean": 1.24394
+    },
+    "curved_ratio": {
+      "n": 300,
+      "min": 0.0,
+      "p10": 0.28097,
+      "p25": 0.42031,
+      "p50": 0.56294,
+      "p75": 0.72918,
+      "p90": 0.84915,
+      "max": 0.99482,
+      "mean": 0.56326
+    },
+    "oblique_area": {
+      "n": 300,
+      "min": 0.0,
+      "p10": 0.0,
+      "p25": 0.0,
+      "p50": 0.01273,
+      "p75": 0.07931,
+      "p90": 0.18673,
+      "max": 1.0,
+      "mean": 0.06439
+    }
+  },
+  "ref_grabcad_hard80_quantiles": {
+    "faces": {
+      "n": 80,
+      "min": 56.0,
+      "p10": 80.0,
+      "p25": 97.5,
+      "p50": 135.5,
+      "p75": 175.0,
+      "p90": 218.2,
+      "max": 282.0,
+      "mean": 141.975
+    },
+    "min_ext": {
+      "n": 80,
+      "min": 0.12962,
+      "p10": 0.19855,
+      "p25": 0.27836,
+      "p50": 0.45945,
+      "p75": 0.62907,
+      "p90": 0.74664,
+      "max": 0.95646,
+      "mean": 0.46869
+    },
+    "h_dir": {
+      "n": 80,
+      "min": 1.77521,
+      "p10": 2.18901,
+      "p25": 2.31998,
+      "p50": 2.47423,
+      "p75": 2.68282,
+      "p90": 2.89202,
+      "max": 3.59094,
+      "mean": 2.5017
+    },
+    "curved_ratio": {
+      "n": 80,
+      "min": 0.06748,
+      "p10": 0.1765,
+      "p25": 0.31413,
+      "p50": 0.46042,
+      "p75": 0.5814,
+      "p90": 0.66465,
+      "max": 0.77564,
+      "mean": 0.44512
+    },
+    "oblique_area": {
+      "n": 80,
+      "min": 0.0,
+      "p10": 0.03469,
+      "p25": 0.09069,
+      "p50": 0.17602,
+      "p75": 0.27208,
+      "p90": 0.38884,
+      "max": 0.63016,
+      "mean": 0.19115
+    }
+  },
+  "wave1_strict_tier_counts": {
+    "01_oblique_multi_axis": 0,
+    "02_freeform_loft_spline": 0,
+    "03_sweep_torus_manifold": 3,
+    "04_revolve_spoked_hub": 0,
+    "05_shell_cavity_housing": 3,
+    "06_multiview_sculpt": 0,
+    "07_prismatic_3axis_mech": 0,
+    "08_hybrid_rare_ops": 0
+  },
+  "wave1_geo_tier_counts": {
+    "01_oblique_multi_axis": 29,
+    "02_freeform_loft_spline": 13,
+    "03_sweep_torus_manifold": 19,
+    "04_revolve_spoked_hub": 0,
+    "05_shell_cavity_housing": 14,
+    "06_multiview_sculpt": 0,
+    "07_prismatic_3axis_mech": 9,
+    "08_hybrid_rare_ops": 0
+  },
+  "ref_hard80_strict_tier_counts": {
+    "01_oblique_multi_axis": 27,
+    "02_freeform_loft_spline": 14,
+    "03_sweep_torus_manifold": 11,
+    "04_revolve_spoked_hub": 15,
+    "05_shell_cavity_housing": 30,
+    "06_multiview_sculpt": 15,
+    "07_prismatic_3axis_mech": 17,
+    "08_hybrid_rare_ops": 31
+  },
+  "rare_op_coverage": {
+    "revolve": {
+      "wave1_freq": 0.0469,
+      "wave1_count": 18,
+      "nat_ref": 0.23,
+      "h80_ref": 0.2
+    },
+    "shell": {
+      "wave1_freq": 0.0625,
+      "wave1_count": 24,
+      "nat_ref": 0.01333,
+      "h80_ref": 0.025
+    },
+    "loft": {
+      "wave1_freq": 0.0833,
+      "wave1_count": 32,
+      "nat_ref": 0.02667,
+      "h80_ref": 0.125
+    },
+    "sweep": {
+      "wave1_freq": 0.0625,
+      "wave1_count": 24,
+      "nat_ref": 0.05667,
+      "h80_ref": 0.1375
+    },
+    "spline": {
+      "wave1_freq": 0.0,
+      "wave1_count": 0,
+      "nat_ref": 0.04,
+      "h80_ref": 0.2125
+    },
+    "intersect": {
+      "wave1_freq": 0.0156,
+      "wave1_count": 6,
+      "nat_ref": 0.32,
+      "h80_ref": 0.8375
+    },
+    "mirror": {
+      "wave1_freq": 0.125,
+      "wave1_count": 48,
+      "nat_ref": 0.09333,
+      "h80_ref": 0.3375
+    },
+    "ellipse": {
+      "wave1_freq": 0.0,
+      "wave1_count": 0,
+      "nat_ref": null,
+      "h80_ref": null
+    },
+    "offset2D": {
+      "wave1_freq": 0.0,
+      "wave1_count": 0,
+      "nat_ref": 0.00667,
+      "h80_ref": 0.0375
+    },
+    "twistExtrude": {
+      "wave1_freq": 0.0,
+      "wave1_count": 0,
+      "nat_ref": null,
+      "h80_ref": null
+    },
+    "fillet": {
+      "wave1_freq": 0.6406,
+      "wave1_count": 246,
+      "nat_ref": 0.70333,
+      "h80_ref": 0.95
+    },
+    "chamfer": {
+      "wave1_freq": 0.6354,
+      "wave1_count": 244,
+      "nat_ref": 0.31667,
+      "h80_ref": 0.5875
+    },
+    "cskHole": {
+      "wave1_freq": 0.1016,
+      "wave1_count": 39,
+      "nat_ref": null,
+      "h80_ref": null
+    },
+    "cboreHole": {
+      "wave1_freq": 0.2708,
+      "wave1_count": 104,
+      "nat_ref": null,
+      "h80_ref": null
+    },
+    "slot2D": {
+      "wave1_freq": 0.4089,
+      "wave1_count": 157,
+      "nat_ref": 0.13,
+      "h80_ref": 0.175
+    }
+  },
+  "benchmark_knn_coverage": {
+    "deepcad": {
+      "n_bench": 299,
+      "nn_iou_mean": 0.6152,
+      "nn_iou_p25": 0.5349,
+      "nn_iou_p50": 0.6169,
+      "nn_iou_p75": 0.7064,
+      "nn_iou_p90": 0.8,
+      "cov_ge_060": 0.5819,
+      "cov_ge_065": 0.4181,
+      "cov_ge_070": 0.2609,
+      "cov_ge_075": 0.1706,
+      "cov_ge_080": 0.1037
+    },
+    "fusion360": {
+      "n_bench": 300,
+      "nn_iou_mean": 0.5808,
+      "nn_iou_p25": 0.4847,
+      "nn_iou_p50": 0.5814,
+      "nn_iou_p75": 0.6924,
+      "nn_iou_p90": 0.7856,
+      "cov_ge_060": 0.4433,
+      "cov_ge_065": 0.3367,
+      "cov_ge_070": 0.2367,
+      "cov_ge_075": 0.1467,
+      "cov_ge_080": 0.0767
+    },
+    "grabcad_natural": {
+      "n_bench": 300,
+      "nn_iou_mean": 0.4985,
+      "nn_iou_p25": 0.3868,
+      "nn_iou_p50": 0.4978,
+      "nn_iou_p75": 0.6097,
+      "nn_iou_p90": 0.7029,
+      "cov_ge_060": 0.28,
+      "cov_ge_065": 0.1733,
+      "cov_ge_070": 0.1067,
+      "cov_ge_075": 0.0633,
+      "cov_ge_080": 0.0267
+    },
+    "grabcad_hard80": {
+      "n_bench": 80,
+      "nn_iou_mean": 0.4068,
+      "nn_iou_p25": 0.3385,
+      "nn_iou_p50": 0.3987,
+      "nn_iou_p75": 0.4694,
+      "nn_iou_p90": 0.5176,
+      "cov_ge_060": 0.0125,
+      "cov_ge_065": 0.0125,
+      "cov_ge_070": 0.0,
+      "cov_ge_075": 0.0,
+      "cov_ge_080": 0.0
+    }
+  },
+  "dynamic_wave2_specs_meta": [
+    {
+      "grammar_id": "g21_def_aspect_rebalance",
+      "regime": "natural",
+      "target_tier": null,
+      "target_aspect": "thin",
+      "seed_uuid": "batch_0021__00001903_automotive-radiators-1-s14d951c2148aa6d07b644973",
+      "seed_family": "automotive-radiators-1",
+      "seed_geo_desc": {
+        "solids": 1,
+        "faces": 718,
+        "edges": 3076,
+        "n_inner_wires": 392,
+        "vol": 1683.5614026711648,
+        "area": 13320.218972017177,
+        "max_dim": 194.44257207675437,
+        "extents": [
+          1.0,
+          0.10765,
+          0.01332
+        ],
+        "min_ext": 0.013320129292352816,
+        "aspect_bucket": "thin",
+        "solid_fill": 0.1597,
+        "cube_fill": 0.00023,
+        "t_eff": 0.0013,
+        "surf_hist": [
+          184,
+          392,
+          0,
+          0,
+          142,
+          0,
+          0,
+          0
+        ],
+        "n_stypes": 3,
+        "curved_faces": 534,
+        "curved_ratio": 0.74373,
+        "ff_faces": 0,
+        "torus_faces": 142,
+        "ff_area": 0.0,
+        "curved_area": 0.42646,
+        "oblique_area": 0.11932,
+        "n_dirs": 4,
+        "h_dir": 1.51683,
+        "dom_axis": 0.6635,
+        "ff_edge": 0.0
+      },
+      "notes": "CLOSED-LOOP DEFICIT TARGET (Wave-1 aspect gap): `thin` was at 26.6% vs 33.3% GrabCAD Natural target (deficit +6.8%). Also reinforce under-covered natural ops if mechanically authentic: ['intersect', 'revolve', 'cskHole']. Ensure strong structural diversity across L1-L4 (faces ~35-120).",
+      "wave": 2,
+      "deficit_tag": "aspect:thin",
+      "deficit_evidence": {
+        "aspect_fracs_wave1": {
+          "thin": 0.2656,
+          "medium": 0.3177,
+          "blocky": 0.4167
+        },
+        "aspect_deficits": {
+          "thin": 0.0677,
+          "medium": 0.0156,
+          "blocky": -0.0834
+        },
+        "reinforced_ops": [
+          "intersect",
+          "revolve",
+          "cskHole"
+        ]
+      }
+    },
+    {
+      "grammar_id": "g22_def_bench_industrial_bridge",
+      "regime": "hard_tier",
+      "target_tier": "01_oblique_multi_axis",
+      "target_aspect": null,
+      "seed_uuid": "batch_0026__2d387bd68619735d_core-xy-3d-printer-7-s1822c42f6fa5a25b49818bf8",
+      "seed_family": "core-xy-3d-printer-7",
+      "seed_geo_desc": {
+        "solids": 1,
+        "faces": 132,
+        "edges": 622,
+        "n_inner_wires": 25,
+        "vol": 1266838.717786807,
+        "area": 137865.13615062067,
+        "max_dim": 172.85100097046535,
+        "extents": [
+          1.0,
+          0.72727,
+          0.69091
+        ],
+        "min_ext": 0.6909071992638971,
+        "aspect_bucket": "blocky",
+        "solid_fill": 0.48819,
+        "cube_fill": 0.2453,
+        "t_eff": 0.106322,
+        "surf_hist": [
+          80,
+          42,
+          7,
+          0,
+          0,
+          3,
+          0,
+          0
+        ],
+        "n_stypes": 4,
+        "curved_faces": 52,
+        "curved_ratio": 0.39394,
+        "ff_faces": 3,
+        "torus_faces": 0,
+        "ff_area": 0.00068,
+        "curved_area": 0.30789,
+        "oblique_area": 0.17908,
+        "n_dirs": 17,
+        "h_dir": 2.41858,
+        "dom_axis": 0.43905,
+        "ff_edge": 0.02894
+      },
+      "notes": "CLOSED-LOOP DEFICIT TARGET (lowest benchmark k-NN coverage): `grabcad_hard80` median NN IoU32 was 0.3987 (cov@0.75=0.000). Broaden 3D silhouette coverage with diverse aspect ratios, clean multi-axis cuts, ribs, bosses, and pockets.",
+      "wave": 2,
+      "deficit_tag": "bench_cov:grabcad_hard80",
+      "deficit_evidence": {
+        "bench_nn_iou_p50": {
+          "deepcad": 0.6169,
+          "fusion360": 0.5814,
+          "grabcad_natural": 0.4978,
+          "grabcad_hard80": 0.3987
+        },
+        "target_bench": "grabcad_hard80",
+        "tier": "01_oblique_multi_axis"
+      }
+    },
+    {
+      "grammar_id": "g23_def_rare_ops_booster",
+      "regime": "hard_tier",
+      "target_tier": "08_hybrid_rare_ops",
+      "target_aspect": null,
+      "seed_uuid": "batch_0023__259c031cd45345b7_bulldozer-10-sb1020bfce71448d65f3151d2",
+      "seed_family": "bulldozer-10",
+      "seed_geo_desc": {
+        "solids": 1,
+        "faces": 175,
+        "edges": 916,
+        "n_inner_wires": 34,
+        "vol": 1060077.5926395534,
+        "area": 126648.28394655287,
+        "max_dim": 199.04210033940973,
+        "extents": [
+          1.0,
+          0.89313,
+          0.8168
+        ],
+        "min_ext": 0.8167994321119204,
+        "aspect_bucket": "blocky",
+        "solid_fill": 0.18428,
+        "cube_fill": 0.13443,
+        "t_eff": 0.084105,
+        "surf_hist": [
+          88,
+          40,
+          0,
+          10,
+          0,
+          35,
+          0,
+          2
+        ],
+        "n_stypes": 5,
+        "curved_faces": 87,
+        "curved_ratio": 0.49714,
+        "ff_faces": 37,
+        "torus_faces": 0,
+        "ff_area": 0.01881,
+        "curved_area": 0.13775,
+        "oblique_area": 0.22551,
+        "n_dirs": 14,
+        "h_dir": 2.64004,
+        "dom_axis": 0.32159,
+        "ff_edge": 0.17467
+      },
+      "notes": "CLOSED-LOOP DEFICIT TARGET (rare-op deficit): Lowest Wave-1 op doc frequencies were {'offset2D': 0.0, 'ellipse': 0.0, 'twistExtrude': 0.0, 'spline': 0.0}. Authentically incorporate these underrepresented CadQuery operations where mechanically sound (e.g., oval `.ellipse()` flanges/ports, `.offset2D()` stepped gasket walls, `.mirror()` symmetric ribs/lugs, `.cskHole()`/`.cboreHole()` fasteners, `.shell(-t)` open cavities, or `.twistExtrude()` helical features). Keep face counts moderate and OCC-clean.",
+      "wave": 2,
+      "deficit_tag": "rare_ops:offset2D+ellipse+twistExtrude",
+      "deficit_evidence": {
+        "rarest_ops_wave1_freq": {
+          "offset2D": 0.0,
+          "ellipse": 0.0,
+          "twistExtrude": 0.0,
+          "spline": 0.0
+        }
+      }
+    },
+    {
+      "grammar_id": "g24_def_hard_tier_reinforce",
+      "regime": "hard_tier",
+      "target_tier": "01_oblique_multi_axis",
+      "target_aspect": null,
+      "seed_uuid": "batch_0019__00001170_ac-servo-motor-29-sdb664602a7249a5e729144e1",
+      "seed_family": "ac-servo-motor-29",
+      "seed_geo_desc": {
+        "solids": 1,
+        "faces": 142,
+        "edges": 656,
+        "n_inner_wires": 25,
+        "vol": 1103899.7890801283,
+        "area": 91524.71439525169,
+        "max_dim": 172.06269755489356,
+        "extents": [
+          1.0,
+          0.85899,
+          0.70425
+        ],
+        "min_ext": 0.7042512274158783,
+        "aspect_bucket": "blocky",
+        "solid_fill": 0.35822,
+        "cube_fill": 0.21671,
+        "t_eff": 0.140196,
+        "surf_hist": [
+          111,
+          21,
+          10,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "n_stypes": 3,
+        "curved_faces": 31,
+        "curved_ratio": 0.21831,
+        "ff_faces": 0,
+        "torus_faces": 0,
+        "ff_area": 0.0,
+        "curved_area": 0.29156,
+        "oblique_area": 0.61769,
+        "n_dirs": 13,
+        "h_dir": 2.32574,
+        "dom_axis": 0.28,
+        "ff_edge": 0.01829
+      },
+      "notes": "CLOSED-LOOP DEFICIT TARGET (Hard-80 tier gap): Wave-1 preview strict hits for `01_oblique_multi_axis` were 0 (full Wave-1 counts: {'01_oblique_multi_axis': 0, '02_freeform_loft_spline': 0, '03_sweep_torus_manifold': 3, '04_revolve_spoked_hub': 0, '05_shell_cavity_housing': 3, '06_multiview_sculpt': 0, '07_prismatic_3axis_mech': 0, '08_hybrid_rare_ops': 0}). Build a rock-solid, distinct industrial family hitting `01_oblique_multi_axis` strictly on >=70% of variants with rich non-cardinal normals (h_dir >= 2.2) and faces in [60, 185]. Avoid duplicating Wave-1 silhouettes!",
+      "wave": 2,
+      "deficit_tag": "hard_tier:01_oblique_multi_axis",
+      "deficit_evidence": {
+        "wave1_strict_tier_counts": {
+          "01_oblique_multi_axis": 0,
+          "02_freeform_loft_spline": 0,
+          "03_sweep_torus_manifold": 3,
+          "04_revolve_spoked_hub": 0,
+          "05_shell_cavity_housing": 3,
+          "06_multiview_sculpt": 0,
+          "07_prismatic_3axis_mech": 0,
+          "08_hybrid_rare_ops": 0
+        },
+        "selected_tier": "01_oblique_multi_axis"
+      }
+    }
+  ]
+}

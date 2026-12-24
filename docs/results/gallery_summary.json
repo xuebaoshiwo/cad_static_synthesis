@@ -1,0 +1,104 @@
+{
+  "created_at": "2026-12-24T20:15:41+0800",
+  "source": "/shared/ericd/compobrep_synth_20261224/runs/structgram_v1/grammars",
+  "showcase_count": 24,
+  "same_family_groups": [
+    {
+      "grammar_id": "g08_nat_med_pillow_bearing_block",
+      "regime": "natural",
+      "n_variants": 4,
+      "iou_stats": {
+        "min": 0.1977,
+        "mean": 0.2684,
+        "max": 0.3373
+      },
+      "iou_matrix": [
+        [
+          1.0,
+          0.1977,
+          0.2869,
+          0.3373
+        ],
+        [
+          0.1977,
+          1.0,
+          0.2565,
+          0.2719
+        ],
+        [
+          0.2869,
+          0.2565,
+          1.0,
+          0.2601
+        ],
+        [
+          0.3373,
+          0.2719,
+          0.2601,
+          1.0
+        ]
+      ],
+      "seeds": [
+        2116962,
+        5329311,
+        8749300,
+        2278728
+      ]
+    },
+    {
+      "grammar_id": "g15_hard_t03_sweep_torus_elbow",
+      "regime": "hard_tier",
+      "n_variants": 4,
+      "iou_stats": {
+        "min": 0.0332,
+        "mean": 0.1071,
+        "max": 0.2942
+      },
+      "iou_matrix": [
+        [
+          1.0,
+          0.0457,
+          0.0934,
+          0.2942
+        ],
+        [
+          0.0457,
+          1.0,
+          0.111,
+          0.0332
+        ],
+        [
+          0.0934,
+          0.111,
+          1.0,
+          0.0652
+        ],
+        [
+          0.2942,
+          0.0332,
+          0.0652,
+          1.0
+        ]
+      ],
+      "seeds": [
+        9020797,
+        755613,
+        6443735,
+        2735496
+      ]
+    }
+  ],
+  "total_cards": 32,
+  "noop_audited": 32,
+  "noop_verdicts": {
+    "pass": 30,
+    "review": 2
+  },
+  "build_failures": [],
+  "outputs": {
+    "html_gallery": "/shared/ericd/compobrep_synth_20261224/runs/review_gallery/index.html",
+    "contact_sheet_same_family": "/shared/ericd/compobrep_synth_20261224/runs/review_gallery/contact_sheet_same_family.png",
+    "contact_sheet_24_families": "/shared/ericd/compobrep_synth_20261224/runs/review_gallery/contact_sheet_24_families.png"
+  },
+  "elapsed_seconds": 94.89
+}

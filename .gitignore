@@ -1,0 +1,37 @@
+# Python caches & build artifacts
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+dist/
+build/
+.pytest_cache/
+
+# Secrets & local environment
+.env
+.env.*
+!.env.example
+
+# Large runtime data, experiment outputs, and binary caches
+data/
+runs/
+delivery_bundle/
+*.npz
+*.npy
+*.jsonl
+*.zip
+*.tar.gz
+*.step
+*.stp
+*.stl
+*.png
+*.jpg
+*.jpeg
+*.html
+_failed/
+
+# Editor / OS junk
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

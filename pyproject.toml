@@ -1,0 +1,25 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "cad-static-synthesis"
+version = "0.1.0"
+description = "StructGram-CAD: Anti-Modality-Shortcut Structural Part-Family Grammar Synthesis for Million-Scale B-Rep to CadQuery Data"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+    "numpy>=1.24",
+    "httpx>=0.25",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=7.4",
+]
+render = [
+    "pillow>=10.0",
+]
+
+[tool.setuptools.packages.find]
+include = ["structgram*", "compobrep*", "baselines*"]
